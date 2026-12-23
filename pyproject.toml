@@ -1,0 +1,15 @@
+[project]
+name = "bsai-comfyui-magi2-prompt"
+version = "1.0.0"
+description = "Magi-2 two-stage prompt compiler for ComfyUI: brief -> caption JSON -> Preview / Refiner prompts, powered by the BSAI Qwen LLM nodes"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/xm6018924/BSAI-ComfyUI-Magi2-Prompt"
+
+[tool.comfy]
+PublisherId = "bsai"
+DisplayName = "BSAI Magi2 Prompt"
+Icon = ""

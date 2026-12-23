@@ -1,0 +1,1689 @@
+{
+ "id": "809659d2-ffdc-445a-8c16-7155b36c01ec",
+ "revision": 0,
+ "last_node_id": 101,
+ "last_link_id": 11,
+ "nodes": [
+  {
+   "id": 1,
+   "type": "BSAI_Magi2_Check",
+   "pos": [
+    -446.26896591756656,
+    380
+   ],
+   "size": [
+    425.14958897309657,
+    58
+   ],
+   "flags": {},
+   "order": 0,
+   "mode": 0,
+   "properties": {
+    "enableTabs": false,
+    "tabWidth": 65,
+    "tabXOffset": 10,
+    "hasSecondTab": false,
+    "secondTabText": "Send Back",
+    "secondTabOffset": 80,
+    "secondTabWidth": 65,
+    "aux_id": "xm6018924/BSAI-ComfyUI-Magi2",
+    "ver": "48b0e7fd892188dfae873ce56930daafba1102e0",
+    "Node name for S&R": "BSAI_Magi2_Check",
+    "ue_properties": {
+     "widget_ue_connectable": {},
+     "version": "8.0.2",
+     "input_ue_unconnectable": {}
+    }
+   },
+   "inputs": [
+    {
+     "label": "wanGP_dir",
+     "localized_name": "wanGP_dir",
+     "name": "wanGP_dir",
+     "type": "STRING",
+     "widget": {
+      "name": "wanGP_dir"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "label": "report",
+     "localized_name": "report",
+     "name": "report",
+     "type": "STRING",
+     "links": null
+    }
+   ],
+   "title": "① 环境自检（先跑这个）",
+   "widgets_values": [
+    ""
+   ],
+   "widgets_values_named": {
+    "wanGP_dir": ""
+   },
+   "bgcolor": "rgba(0,0,0,0)"
+  },
+  {
+   "id": 2,
+   "type": "BSAI_Magi2_Preview",
+   "pos": [
+    580,
+    380
+   ],
+   "size": [
+    430,
+    520
+   ],
+   "flags": {},
+   "order": 8,
+   "mode": 0,
+   "properties": {
+    "enableTabs": false,
+    "tabWidth": 65,
+    "tabXOffset": 10,
+    "hasSecondTab": false,
+    "secondTabText": "Send Back",
+    "secondTabOffset": 80,
+    "secondTabWidth": 65,
+    "aux_id": "xm6018924/BSAI-ComfyUI-Magi2",
+    "ver": "48b0e7fd892188dfae873ce56930daafba1102e0",
+    "Node name for S&R": "BSAI_Magi2_Preview",
+    "ue_properties": {
+     "widget_ue_connectable": {},
+     "version": "8.0.2",
+     "input_ue_unconnectable": {}
+    }
+   },
+   "inputs": [
+    {
+     "label": "prompt",
+     "localized_name": "prompt",
+     "name": "prompt",
+     "type": "STRING",
+     "widget": {
+      "name": "prompt"
+     },
+     "link": 10
+    },
+    {
+     "label": "resolution",
+     "localized_name": "resolution",
+     "name": "resolution",
+     "type": "COMBO",
+     "widget": {
+      "name": "resolution"
+     },
+     "link": null
+    },
+    {
+     "label": "steps",
+     "localized_name": "steps",
+     "name": "steps",
+     "type": "INT",
+     "widget": {
+      "name": "steps"
+     },
+     "link": null
+    },
+    {
+     "label": "seed",
+     "localized_name": "seed",
+     "name": "seed",
+     "type": "INT",
+     "widget": {
+      "name": "seed"
+     },
+     "link": null
+    },
+    {
+     "label": "wanGP_dir",
+     "localized_name": "wanGP_dir",
+     "name": "wanGP_dir",
+     "type": "STRING",
+     "widget": {
+      "name": "wanGP_dir"
+     },
+     "link": null
+    },
+    {
+     "label": "free_vram_first",
+     "localized_name": "free_vram_first",
+     "name": "free_vram_first",
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "free_vram_first"
+     },
+     "link": null
+    },
+    {
+     "label": "video_length",
+     "localized_name": "video_length",
+     "name": "video_length",
+     "shape": 7,
+     "type": "INT",
+     "widget": {
+      "name": "video_length"
+     },
+     "link": null
+    },
+    {
+     "label": "guidance",
+     "localized_name": "guidance",
+     "name": "guidance",
+     "shape": 7,
+     "type": "FLOAT",
+     "widget": {
+      "name": "guidance"
+     },
+     "link": null
+    },
+    {
+     "label": "audio_guidance",
+     "localized_name": "audio_guidance",
+     "name": "audio_guidance",
+     "shape": 7,
+     "type": "FLOAT",
+     "widget": {
+      "name": "audio_guidance"
+     },
+     "link": null
+    },
+    {
+     "label": "flow_shift",
+     "localized_name": "flow_shift",
+     "name": "flow_shift",
+     "shape": 7,
+     "type": "FLOAT",
+     "widget": {
+      "name": "flow_shift"
+     },
+     "link": null
+    },
+    {
+     "label": "output_dir",
+     "localized_name": "output_dir",
+     "name": "output_dir",
+     "shape": 7,
+     "type": "STRING",
+     "widget": {
+      "name": "output_dir"
+     },
+     "link": null
+    },
+    {
+     "label": "profile",
+     "localized_name": "profile",
+     "name": "profile",
+     "shape": 7,
+     "type": "INT",
+     "widget": {
+      "name": "profile"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "label": "video",
+     "localized_name": "video",
+     "name": "video",
+     "type": "VIDEO",
+     "links": null
+    },
+    {
+     "label": "video_path",
+     "localized_name": "video_path",
+     "name": "video_path",
+     "type": "STRING",
+     "links": [
+      1
+     ]
+    },
+    {
+     "label": "log",
+     "localized_name": "log",
+     "name": "log",
+     "type": "STRING",
+     "links": null
+    }
+   ],
+   "title": "② Preview 896x512",
+   "widgets_values": [
+    "A rainy neon street at night, cinematic, shallow depth of field. A woman in a yellow raincoat walks toward the camera under a transparent umbrella. 0-4s: she walks past glowing shop signs, reflections shimmering on the wet pavement. 4-7s: she stops and looks up at the sky. 7-10s: she smiles and says \"Finally, the rain.\" Sound: steady rain drumming on the umbrella, distant traffic, her soft clear voice.",
+    "896x512",
+    100,
+    42,
+    "fixed",
+    "",
+    true,
+    125,
+    5,
+    7,
+    7,
+    "",
+    4
+   ],
+   "widgets_values_named": {
+    "prompt": "A rainy neon street at night, cinematic, shallow depth of field. A woman in a yellow raincoat walks toward the camera under a transparent umbrella. 0-4s: she walks past glowing shop signs, reflections shimmering on the wet pavement. 4-7s: she stops and looks up at the sky. 7-10s: she smiles and says \"Finally, the rain.\" Sound: steady rain drumming on the umbrella, distant traffic, her soft clear voice.",
+    "resolution": "896x512",
+    "steps": 100,
+    "seed": 42,
+    "control_after_generate": "fixed",
+    "wanGP_dir": "",
+    "free_vram_first": true,
+    "video_length": 125,
+    "guidance": 5,
+    "audio_guidance": 7,
+    "flow_shift": 7,
+    "output_dir": "",
+    "profile": 4
+   },
+   "bgcolor": "rgba(0,0,0,0)"
+  },
+  {
+   "id": 3,
+   "type": "BSAI_Magi2_Refiner",
+   "pos": [
+    1080,
+    380
+   ],
+   "size": [
+    436.436986216371,
+    565.917610854382
+   ],
+   "flags": {},
+   "order": 9,
+   "mode": 0,
+   "properties": {
+    "enableTabs": false,
+    "tabWidth": 65,
+    "tabXOffset": 10,
+    "hasSecondTab": false,
+    "secondTabText": "Send Back",
+    "secondTabOffset": 80,
+    "secondTabWidth": 65,
+    "aux_id": "xm6018924/BSAI-ComfyUI-Magi2",
+    "ver": "48b0e7fd892188dfae873ce56930daafba1102e0",
+    "Node name for S&R": "BSAI_Magi2_Refiner",
+    "ue_properties": {
+     "widget_ue_connectable": {},
+     "version": "8.0.2",
+     "input_ue_unconnectable": {}
+    }
+   },
+   "inputs": [
+    {
+     "label": "preview_video",
+     "localized_name": "preview_video",
+     "name": "preview_video",
+     "type": "STRING",
+     "widget": {
+      "name": "preview_video"
+     },
+     "link": null
+    },
+    {
+     "label": "prompt",
+     "localized_name": "prompt",
+     "name": "prompt",
+     "type": "STRING",
+     "widget": {
+      "name": "prompt"
+     },
+     "link": 11
+    },
+    {
+     "label": "wanGP_dir",
+     "localized_name": "wanGP_dir",
+     "name": "wanGP_dir",
+     "type": "STRING",
+     "widget": {
+      "name": "wanGP_dir"
+     },
+     "link": null
+    },
+    {
+     "label": "free_vram_first",
+     "localized_name": "free_vram_first",
+     "name": "free_vram_first",
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "free_vram_first"
+     },
+     "link": null
+    },
+    {
+     "label": "preview_video_in",
+     "localized_name": "preview_video_in",
+     "name": "preview_video_in",
+     "shape": 7,
+     "type": "STRING",
+     "link": 1
+    },
+    {
+     "label": "steps",
+     "localized_name": "steps",
+     "name": "steps",
+     "shape": 7,
+     "type": "INT",
+     "widget": {
+      "name": "steps"
+     },
+     "link": null
+    },
+    {
+     "label": "seed",
+     "localized_name": "seed",
+     "name": "seed",
+     "shape": 7,
+     "type": "INT",
+     "widget": {
+      "name": "seed"
+     },
+     "link": null
+    },
+    {
+     "label": "resolution",
+     "localized_name": "resolution",
+     "name": "resolution",
+     "shape": 7,
+     "type": "COMBO",
+     "widget": {
+      "name": "resolution"
+     },
+     "link": null
+    },
+    {
+     "label": "guidance",
+     "localized_name": "guidance",
+     "name": "guidance",
+     "shape": 7,
+     "type": "FLOAT",
+     "widget": {
+      "name": "guidance"
+     },
+     "link": null
+    },
+    {
+     "label": "flow_shift",
+     "localized_name": "flow_shift",
+     "name": "flow_shift",
+     "shape": 7,
+     "type": "FLOAT",
+     "widget": {
+      "name": "flow_shift"
+     },
+     "link": null
+    },
+    {
+     "label": "output_dir",
+     "localized_name": "output_dir",
+     "name": "output_dir",
+     "shape": 7,
+     "type": "STRING",
+     "widget": {
+      "name": "output_dir"
+     },
+     "link": null
+    },
+    {
+     "label": "profile",
+     "localized_name": "profile",
+     "name": "profile",
+     "shape": 7,
+     "type": "INT",
+     "widget": {
+      "name": "profile"
+     },
+     "link": null
+    },
+    {
+     "label": "force_1920x1088",
+     "localized_name": "force_1920x1088",
+     "name": "force_1920x1088",
+     "shape": 7,
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "force_1920x1088"
+     },
+     "link": null
+    },
+    {
+     "label": "weight_choice",
+     "localized_name": "weight_choice",
+     "name": "weight_choice",
+     "shape": 7,
+     "type": "COMBO",
+     "widget": {
+      "name": "weight_choice"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "label": "video",
+     "localized_name": "video",
+     "name": "video",
+     "type": "VIDEO",
+     "links": [
+      2
+     ]
+    },
+    {
+     "label": "video_path",
+     "localized_name": "video_path",
+     "name": "video_path",
+     "type": "STRING",
+     "links": null
+    },
+    {
+     "label": "log",
+     "localized_name": "log",
+     "name": "log",
+     "type": "STRING",
+     "links": null
+    }
+   ],
+   "title": "③ Refiner 1080p",
+   "widgets_values": [
+    "",
+    "A rainy neon street at night, cinematic, shallow depth of field. A woman in a yellow raincoat walks toward the camera under a transparent umbrella. 0-4s: she walks past glowing shop signs, reflections shimmering on the wet pavement. 4-7s: she stops and looks up at the sky. 7-10s: she smiles and says \"Finally, the rain.\" Sound: steady rain drumming on the umbrella, distant traffic, her soft clear voice.",
+    "",
+    true,
+    5,
+    42,
+    "fixed",
+    "1920x1088",
+    2,
+    5,
+    "",
+    4,
+    "bf16",
+    "bf16"
+   ],
+   "widgets_values_named": {
+    "preview_video": "",
+    "prompt": "A rainy neon street at night, cinematic, shallow depth of field. A woman in a yellow raincoat walks toward the camera under a transparent umbrella. 0-4s: she walks past glowing shop signs, reflections shimmering on the wet pavement. 4-7s: she stops and looks up at the sky. 7-10s: she smiles and says \"Finally, the rain.\" Sound: steady rain drumming on the umbrella, distant traffic, her soft clear voice.",
+    "wanGP_dir": "",
+    "free_vram_first": true,
+    "steps": 5,
+    "seed": 42,
+    "control_after_generate": "fixed",
+    "resolution": "1920x1088",
+    "guidance": 2,
+    "flow_shift": 5,
+    "output_dir": "",
+    "profile": 4,
+    "force_1920x1088": "bf16",
+    "weight_choice": "bf16"
+   },
+   "bgcolor": "rgba(0,0,0,0)"
+  },
+  {
+   "id": 4,
+   "type": "SaveVideo",
+   "pos": [
+    1580,
+    380
+   ],
+   "size": [
+    400,
+    106
+   ],
+   "flags": {},
+   "order": 10,
+   "mode": 0,
+   "properties": {
+    "enableTabs": false,
+    "tabWidth": 65,
+    "tabXOffset": 10,
+    "hasSecondTab": false,
+    "secondTabText": "Send Back",
+    "secondTabOffset": 80,
+    "secondTabWidth": 65,
+    "cnr_id": "comfy-core",
+    "ver": "0.48.0",
+    "Node name for S&R": "SaveVideo",
+    "ue_properties": {
+     "widget_ue_connectable": {},
+     "version": "8.0.2",
+     "input_ue_unconnectable": {}
+    }
+   },
+   "inputs": [
+    {
+     "label": "video",
+     "localized_name": "视频",
+     "name": "video",
+     "type": "VIDEO",
+     "link": 2
+    },
+    {
+     "label": "filename_prefix",
+     "localized_name": "文件名前缀",
+     "name": "filename_prefix",
+     "type": "STRING",
+     "widget": {
+      "name": "filename_prefix"
+     },
+     "link": null
+    },
+    {
+     "label": "format",
+     "localized_name": "格式",
+     "name": "format",
+     "type": "COMFY_DYNAMICCOMBO_V3",
+     "widget": {
+      "name": "format"
+     },
+     "link": null
+    },
+    {
+     "label": "format.codec",
+     "localized_name": "编解码器",
+     "name": "format.codec",
+     "type": "COMFY_DYNAMICCOMBO_V3",
+     "widget": {
+      "name": "format.codec"
+     },
+     "link": null
+    },
+    {
+     "label": "codec",
+     "localized_name": "编码器",
+     "name": "codec",
+     "shape": 7,
+     "type": "COMFY_DYNAMICCOMBO_V3",
+     "widget": {
+      "name": "codec"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "label": "video",
+     "localized_name": "video",
+     "name": "video",
+     "type": "VIDEO",
+     "links": null
+    }
+   ],
+   "title": "④ 保存成片",
+   "widgets_values": [
+    "magi2/magi2_refined",
+    "auto",
+    "auto",
+    "auto"
+   ],
+   "widgets_values_named": {
+    "filename_prefix": "magi2/magi2_refined",
+    "format": "auto",
+    "format.codec": "auto",
+    "codec": "auto"
+   },
+   "bgcolor": "rgba(0,0,0,0)"
+  },
+  {
+   "id": 5,
+   "type": "CR Text",
+   "pos": [
+    -446.26896591756656,
+    502.79493287823374
+   ],
+   "size": [
+    420,
+    226.8984591626006
+   ],
+   "flags": {},
+   "order": 1,
+   "mode": 4,
+   "properties": {
+    "enableTabs": false,
+    "tabWidth": 65,
+    "tabXOffset": 10,
+    "hasSecondTab": false,
+    "secondTabText": "Send Back",
+    "secondTabOffset": 80,
+    "secondTabWidth": 65,
+    "cnr_id": "ComfyUI_Comfyroll_CustomNodes",
+    "ver": "d78b780ae43fcf8c6b7c6505e6ffb4584281ceca",
+    "ue_properties": {
+     "version": "8.0.2",
+     "widget_ue_connectable": {},
+     "input_ue_unconnectable": {},
+     "title_regex": null,
+     "input_regex": null,
+     "group_regex": null,
+     "title_regex_invert": false,
+     "input_regex_invert": false,
+     "group_regex_invert": false,
+     "apply_to_unrepeated": 0,
+     "send_to_any": 0,
+     "string_to_combo": 0,
+     "repeated_type_rule": 0,
+     "group_restricted": 0,
+     "color_restricted": 0
+    },
+    "Node name for S&R": "CR Text"
+   },
+   "inputs": [
+    {
+     "label": "text",
+     "localized_name": "文本",
+     "name": "text",
+     "type": "STRING",
+     "widget": {
+      "name": "text"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "label": "text",
+     "localized_name": "text",
+     "name": "text",
+     "type": "*",
+     "links": []
+    },
+    {
+     "label": "show_help",
+     "localized_name": "show_help",
+     "name": "show_help",
+     "type": "STRING",
+     "links": null
+    }
+   ],
+   "title": "【手动备用】Preview 提示词（已旁路）",
+   "widgets_values": [
+    "[Core concept]\nOne continuous 10-second slow dolly-in across a vast BSAI robotics assembly hall toward UNIT-A7 resting on a circular assembly pedestal, half-finished, chest core still unlit; beside the pedestal, LAMB-07 the robotic lamb rests dormant on a low assembly mat, holographic blueprints floating around both bodies.\n\n[Subjects and space]\nUNIT-A7, a humanoid android with elegant female-leaning proportions and a 178cm slender frame. Shell: matte pearl-white and gunmetal-gray alloy panels with brushed titanium seams; exposed blue-lit coil joints and slim hydraulic struts at the shoulders, elbows, hips and knees. A smooth faceless cranial shell with two thin silver sensor fins swept back at the sides; the face is a soft holographic projection of pale cyan-blue light lines forming androgynous eyes and brows, faintly glowing. Chest: a ring-shaped energy core emitting cold blue-white pulsing light. Hands: five articulated precision fingers with metallic knuckles and blue circuit traces. Short foldable cooling fins along the spine. No human skin, entirely mechanical.\nLAMB-07, a robotic lamb companion for the 2027 Year of the Sheep, built by BSAI: compact rounded body about knee-height, matte pearl-white alloy shell covered in fine silver wire-cluster fleece tufts, two slender spiral silver metal horns on the head, four articulated jointed legs with small hooves, a short tail with a fluffy metal-wire pom, large round cyan-blue glowing eye lenses, faint blue coil traces along the legs, a small ring charm on the neck. No wool fiber, entirely mechanical.\nSetting: Year 2149 inside the BSAI advanced robotics facility: a vast automated manufacturing hall and its adjacent elevated test corridor opening onto a coastal megacity. Cold-blue dominant lighting with restrained magenta and amber accents, reflective wet metal flooring, floating holographic schematics, construction drones and robotic arms, volumetric light through dust and mist particles, cinematic shallow depth of field. Multiple suspended robotic arms line the hall; bare android skeletons stand on other production lines, parts racks and tool rails along the walls, cold white overhead work lights cut through dust, the reflective metal floor mirrors work lights and blue holographic schematics.\n\n[Shot progression]\n0.0-3.0s: Camera at the hall entrance in a wide establishing shot, slow dolly-in at 0.3m/s; rows of idle robotic arms and hovering construction drones, the reflective floor mirroring cold work lights and cyan holograms.\n3.0-6.0s: Push toward the circular pedestal; UNIT-A7 reclined on the mount, pearl-white and gunmetal panels assembled, coil joints dark and unlit, the core a dormant gray ring; holographic schematic sheets orbit the upper body. On the low mat beside it, LAMB-07 rests dormant, spiral silver horns and silver-wire fleece tufts visible, eye lenses dark.\n6.0-10.0s: Settle into a medium hero framing at a slight low angle; a work-light beam cuts through dust; the dormant android stands as the center of the hall while the lamb rests on its mat in soft background bokeh; background arms and skeletons blur out.\n\n[Sound]\nAmbience: deep factory hall hum, distant hydraulic arm movement, ventilation airflow, faint electrical buzz from overhead rails.\nFoley: robotic arm servo whirs, low metallic structure resonance, hologram projection fizz, occasional clink of metal parts, faint wire-fleece rustle from the dormant lamb.\nMusic: ambient electronic pad, low synth drone and a slowly swelling texture, restrained and spacious, instrumental only.\n\n[Global visuals]\n24fps cinematic look, high dynamic range, cold-blue dominant grade with restrained magenta and amber accents, realistic metal and glass reflections, volumetric light, fine dust and mist particles, shallow depth of field with soft bokeh, natural film grain, even exposure, no color clipping, no crushed magenta or orange, no over-smoothed surfaces.\n\n[Key constraints]\nOne continuous take, no cuts or black frames; UNIT-A7's shell design, head shape, color scheme and chest core identical across all phases; LAMB-07's rounded body, spiral silver horns, wire fleece tufts and eye lenses identical across all phases; no readable on-screen text or logos; no human skin; no duplicated or extra limbs; mechanical joints and circuitry stay coherent.\n"
+   ],
+   "widgets_values_named": {
+    "text": "[Core concept]\nOne continuous 10-second slow dolly-in across a vast BSAI robotics assembly hall toward UNIT-A7 resting on a circular assembly pedestal, half-finished, chest core still unlit; beside the pedestal, LAMB-07 the robotic lamb rests dormant on a low assembly mat, holographic blueprints floating around both bodies.\n\n[Subjects and space]\nUNIT-A7, a humanoid android with elegant female-leaning proportions and a 178cm slender frame. Shell: matte pearl-white and gunmetal-gray alloy panels with brushed titanium seams; exposed blue-lit coil joints and slim hydraulic struts at the shoulders, elbows, hips and knees. A smooth faceless cranial shell with two thin silver sensor fins swept back at the sides; the face is a soft holographic projection of pale cyan-blue light lines forming androgynous eyes and brows, faintly glowing. Chest: a ring-shaped energy core emitting cold blue-white pulsing light. Hands: five articulated precision fingers with metallic knuckles and blue circuit traces. Short foldable cooling fins along the spine. No human skin, entirely mechanical.\nLAMB-07, a robotic lamb companion for the 2027 Year of the Sheep, built by BSAI: compact rounded body about knee-height, matte pearl-white alloy shell covered in fine silver wire-cluster fleece tufts, two slender spiral silver metal horns on the head, four articulated jointed legs with small hooves, a short tail with a fluffy metal-wire pom, large round cyan-blue glowing eye lenses, faint blue coil traces along the legs, a small ring charm on the neck. No wool fiber, entirely mechanical.\nSetting: Year 2149 inside the BSAI advanced robotics facility: a vast automated manufacturing hall and its adjacent elevated test corridor opening onto a coastal megacity. Cold-blue dominant lighting with restrained magenta and amber accents, reflective wet metal flooring, floating holographic schematics, construction drones and robotic arms, volumetric light through dust and mist particles, cinematic shallow depth of field. Multiple suspended robotic arms line the hall; bare android skeletons stand on other production lines, parts racks and tool rails along the walls, cold white overhead work lights cut through dust, the reflective metal floor mirrors work lights and blue holographic schematics.\n\n[Shot progression]\n0.0-3.0s: Camera at the hall entrance in a wide establishing shot, slow dolly-in at 0.3m/s; rows of idle robotic arms and hovering construction drones, the reflective floor mirroring cold work lights and cyan holograms.\n3.0-6.0s: Push toward the circular pedestal; UNIT-A7 reclined on the mount, pearl-white and gunmetal panels assembled, coil joints dark and unlit, the core a dormant gray ring; holographic schematic sheets orbit the upper body. On the low mat beside it, LAMB-07 rests dormant, spiral silver horns and silver-wire fleece tufts visible, eye lenses dark.\n6.0-10.0s: Settle into a medium hero framing at a slight low angle; a work-light beam cuts through dust; the dormant android stands as the center of the hall while the lamb rests on its mat in soft background bokeh; background arms and skeletons blur out.\n\n[Sound]\nAmbience: deep factory hall hum, distant hydraulic arm movement, ventilation airflow, faint electrical buzz from overhead rails.\nFoley: robotic arm servo whirs, low metallic structure resonance, hologram projection fizz, occasional clink of metal parts, faint wire-fleece rustle from the dormant lamb.\nMusic: ambient electronic pad, low synth drone and a slowly swelling texture, restrained and spacious, instrumental only.\n\n[Global visuals]\n24fps cinematic look, high dynamic range, cold-blue dominant grade with restrained magenta and amber accents, realistic metal and glass reflections, volumetric light, fine dust and mist particles, shallow depth of field with soft bokeh, natural film grain, even exposure, no color clipping, no crushed magenta or orange, no over-smoothed surfaces.\n\n[Key constraints]\nOne continuous take, no cuts or black frames; UNIT-A7's shell design, head shape, color scheme and chest core identical across all phases; LAMB-07's rounded body, spiral silver horns, wire fleece tufts and eye lenses identical across all phases; no readable on-screen text or logos; no human skin; no duplicated or extra limbs; mechanical joints and circuitry stay coherent.\n"
+   },
+   "bgcolor": "rgba(0,0,0,0)"
+  },
+  {
+   "id": 6,
+   "type": "CR Text",
+   "pos": [
+    -436.26896591756656,
+    781.571751267348
+   ],
+   "size": [
+    400,
+    200
+   ],
+   "flags": {},
+   "order": 2,
+   "mode": 4,
+   "properties": {
+    "enableTabs": false,
+    "tabWidth": 65,
+    "tabXOffset": 10,
+    "hasSecondTab": false,
+    "secondTabText": "Send Back",
+    "secondTabOffset": 80,
+    "secondTabWidth": 65,
+    "cnr_id": "ComfyUI_Comfyroll_CustomNodes",
+    "ver": "d78b780ae43fcf8c6b7c6505e6ffb4584281ceca",
+    "ue_properties": {
+     "version": "8.0.2",
+     "widget_ue_connectable": {},
+     "input_ue_unconnectable": {},
+     "title_regex": null,
+     "input_regex": null,
+     "group_regex": null,
+     "title_regex_invert": false,
+     "input_regex_invert": false,
+     "group_regex_invert": false,
+     "apply_to_unrepeated": 0,
+     "send_to_any": 0,
+     "string_to_combo": 0,
+     "repeated_type_rule": 0,
+     "group_restricted": 0,
+     "color_restricted": 0
+    },
+    "Node name for S&R": "CR Text"
+   },
+   "inputs": [
+    {
+     "label": "text",
+     "localized_name": "文本",
+     "name": "text",
+     "type": "STRING",
+     "widget": {
+      "name": "text"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "label": "text",
+     "localized_name": "text",
+     "name": "text",
+     "type": "*",
+     "links": []
+    },
+    {
+     "label": "show_help",
+     "localized_name": "show_help",
+     "name": "show_help",
+     "type": "STRING",
+     "links": null
+    }
+   ],
+   "title": "【手动备用】Refiner 提示词（已旁路）",
+   "widgets_values": [
+    ""
+   ],
+   "widgets_values_named": {
+    "text": ""
+   },
+   "bgcolor": "rgba(0,0,0,0)"
+  },
+  {
+   "id": 7,
+   "type": "BSAI_H3_UnloadModel",
+   "pos": [
+    327.37310779510165,
+    -1123.9891049165612
+   ],
+   "size": [
+    190.53671875,
+    26
+   ],
+   "flags": {},
+   "order": 3,
+   "mode": 4,
+   "properties": {
+    "enableTabs": false,
+    "tabWidth": 65,
+    "tabXOffset": 10,
+    "hasSecondTab": false,
+    "secondTabText": "Send Back",
+    "secondTabOffset": 80,
+    "secondTabWidth": 65,
+    "aux_id": "xm6018924/BSAI-MiniMAX-H3-Prompt",
+    "ver": "577d7706615c4fef019e41e57dcf981dfa74aef3",
+    "ue_properties": {
+     "widget_ue_connectable": {},
+     "version": "7.8",
+     "input_ue_unconnectable": {}
+    },
+    "Node name for S&R": "BSAI_H3_UnloadModel"
+   },
+   "inputs": [
+    {
+     "label": "any_input",
+     "localized_name": "any_input",
+     "name": "any_input",
+     "type": "*",
+     "link": 6
+    }
+   ],
+   "outputs": [
+    {
+     "label": "any_output",
+     "localized_name": "any_output",
+     "name": "any_output",
+     "type": "*",
+     "links": [
+      7
+     ]
+    }
+   ],
+   "bgcolor": "rgba(0,0,0,0)"
+  },
+  {
+   "id": 8,
+   "type": "PreviewAny",
+   "pos": [
+    540.5867877071888,
+    -1129.215284026464
+   ],
+   "size": [
+    840.4912639529391,
+    1116.5175761942394
+   ],
+   "flags": {},
+   "order": 4,
+   "mode": 4,
+   "properties": {
+    "enableTabs": false,
+    "tabWidth": 65,
+    "tabXOffset": 10,
+    "hasSecondTab": false,
+    "secondTabText": "Send Back",
+    "secondTabOffset": 80,
+    "secondTabWidth": 65,
+    "cnr_id": "comfy-core",
+    "ver": "0.33.0",
+    "ue_properties": {
+     "widget_ue_connectable": {},
+     "version": "7.8",
+     "input_ue_unconnectable": {}
+    },
+    "Node name for S&R": "PreviewAny"
+   },
+   "inputs": [
+    {
+     "label": "source",
+     "localized_name": "源",
+     "name": "source",
+     "type": "*",
+     "link": 7
+    }
+   ],
+   "outputs": [
+    {
+     "label": "STRING",
+     "localized_name": "字符串",
+     "name": "STRING",
+     "type": "STRING",
+     "links": []
+    }
+   ],
+   "widgets_values": [],
+   "widgets_values_named": {},
+   "bgcolor": "rgba(0,0,0,0)"
+  },
+  {
+   "id": 9,
+   "type": "BSAI_QwenModelLoader",
+   "pos": [
+    -460,
+    -200
+   ],
+   "size": [
+    572.1304216898593,
+    514
+   ],
+   "flags": {},
+   "order": 5,
+   "mode": 0,
+   "properties": {
+    "enableTabs": false,
+    "tabWidth": 65,
+    "tabXOffset": 10,
+    "hasSecondTab": false,
+    "secondTabText": "Send Back",
+    "secondTabOffset": 80,
+    "secondTabWidth": 65,
+    "aux_id": "xm6018924/BSAI_ComfyUI_Nodes",
+    "ver": "77595e89108d556c0fb2f25af7fd2316acdf82c1",
+    "ue_properties": {
+     "widget_ue_connectable": {},
+     "input_ue_unconnectable": {},
+     "version": "7.8"
+    },
+    "Node name for S&R": "BSAI_QwenModelLoader"
+   },
+   "inputs": [
+    {
+     "label": "backend",
+     "localized_name": "backend",
+     "name": "backend",
+     "type": "COMBO",
+     "widget": {
+      "name": "backend"
+     },
+     "link": null
+    },
+    {
+     "label": "model_family",
+     "localized_name": "model_family",
+     "name": "model_family",
+     "type": "COMBO",
+     "widget": {
+      "name": "model_family"
+     },
+     "link": null
+    },
+    {
+     "label": "model_file",
+     "localized_name": "model_file",
+     "name": "model_file",
+     "type": "COMBO",
+     "widget": {
+      "name": "model_file"
+     },
+     "link": null
+    },
+    {
+     "label": "mmproj",
+     "localized_name": "mmproj",
+     "name": "mmproj",
+     "type": "COMBO",
+     "widget": {
+      "name": "mmproj"
+     },
+     "link": null
+    },
+    {
+     "label": "enable_thinking",
+     "localized_name": "enable_thinking",
+     "name": "enable_thinking",
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "enable_thinking"
+     },
+     "link": null
+    },
+    {
+     "label": "context_length",
+     "localized_name": "context_length",
+     "name": "context_length",
+     "type": "INT",
+     "widget": {
+      "name": "context_length"
+     },
+     "link": null
+    },
+    {
+     "label": "gpu_layers",
+     "localized_name": "gpu_layers",
+     "name": "gpu_layers",
+     "type": "INT",
+     "widget": {
+      "name": "gpu_layers"
+     },
+     "link": null
+    },
+    {
+     "label": "strata_quant",
+     "localized_name": "strata_quant",
+     "name": "strata_quant",
+     "type": "COMBO",
+     "widget": {
+      "name": "strata_quant"
+     },
+     "link": null
+    },
+    {
+     "label": "ninfer_model",
+     "localized_name": "ninfer_model",
+     "name": "ninfer_model",
+     "type": "COMBO",
+     "widget": {
+      "name": "ninfer_model"
+     },
+     "link": null
+    },
+    {
+     "label": "nemotron_model",
+     "localized_name": "nemotron_model",
+     "name": "nemotron_model",
+     "type": "COMBO",
+     "widget": {
+      "name": "nemotron_model"
+     },
+     "link": null
+    },
+    {
+     "label": "flint_model",
+     "localized_name": "flint_model",
+     "name": "flint_model",
+     "type": "COMBO",
+     "widget": {
+      "name": "flint_model"
+     },
+     "link": null
+    },
+    {
+     "label": "deepseek_model",
+     "localized_name": "deepseek_model",
+     "name": "deepseek_model",
+     "type": "COMBO",
+     "widget": {
+      "name": "deepseek_model"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "label": "model",
+     "localized_name": "model",
+     "name": "model",
+     "type": "BSAI_QWEN_MODEL",
+     "links": [
+      8,
+      9
+     ]
+    }
+   ],
+   "widgets_values": [
+    "llama.cpp (local GGUF)",
+    "Qwen3.8-VL",
+    "Huihui-Qwen3.8-27B-abliterated-Q4_K-noMTP.gguf",
+    "Huihui-Qwen3.8_model-bf16_mmproj.gguf",
+    false,
+    16384,
+    -1,
+    "Auto (auto)",
+    "(Auto — first model found)",
+    "(Auto — first model found)",
+    "(Auto — first model found)",
+    "(Auto — detected build)",
+    "(Auto — first model found)",
+    "(Auto — first pack found)",
+    "Auto (按显存)",
+    "Auto (Q8_0 优先)",
+    "开（推荐）",
+    "(Auto — first pack found)",
+    "Auto",
+    "Auto (16384)"
+   ],
+   "widgets_values_named": {
+    "backend": "BSAI Qwen4 HTTP (Qwen4-35B-A3B @127.0.0.1:8084)",
+    "model_family": "Qwen3.8-VL",
+    "model_file": "Huihui-Qwen3.8-27B-abliterated-Q4_K-noMTP.gguf",
+    "mmproj": "Huihui-Qwen3.8_model-bf16_mmproj.gguf",
+    "enable_thinking": false,
+    "context_length": 65535,
+    "gpu_layers": -1,
+    "strata_quant": "Q2_0 (fastest)",
+    "ninfer_model": "(Auto — first model found)",
+    "nemotron_model": "(Auto — first model found)",
+    "flint_model": "(Auto — first model found)",
+    "deepseek_model": "IST-DAS-2.00bpw"
+   },
+   "bgcolor": "rgba(0,0,0,0)",
+   "title": "⑤ 本地 LLM 引擎（提示词生成用）"
+  },
+  {
+   "id": 10,
+   "type": "BSAI_QwenMultimodalInference",
+   "pos": [
+    -174.61398405633014,
+    -1123.9891049165612
+   ],
+   "size": [
+    441.07442123809506,
+    722
+   ],
+   "flags": {},
+   "order": 6,
+   "mode": 4,
+   "properties": {
+    "enableTabs": false,
+    "tabWidth": 65,
+    "tabXOffset": 10,
+    "hasSecondTab": false,
+    "secondTabText": "Send Back",
+    "secondTabOffset": 80,
+    "secondTabWidth": 65,
+    "aux_id": "xm6018924/BSAI_ComfyUI_Nodes",
+    "ver": "4bba08c5df17fa77e6a40c502626505877e06f78",
+    "ue_properties": {
+     "widget_ue_connectable": {
+      "text": true,
+      "system_prompt": true
+     },
+     "version": "7.8",
+     "input_ue_unconnectable": {}
+    },
+    "Node name for S&R": "BSAI_QwenMultimodalInference"
+   },
+   "inputs": [
+    {
+     "label": "qwen_model",
+     "localized_name": "qwen_model",
+     "name": "qwen_model",
+     "type": "BSAI_QWEN_MODEL",
+     "link": 8
+    },
+    {
+     "label": "text",
+     "localized_name": "text",
+     "name": "text",
+     "type": "STRING",
+     "widget": {
+      "name": "text"
+     },
+     "link": null
+    },
+    {
+     "label": "system_prompt",
+     "localized_name": "system_prompt",
+     "name": "system_prompt",
+     "type": "STRING",
+     "widget": {
+      "name": "system_prompt"
+     },
+     "link": null
+    },
+    {
+     "label": "max_tokens",
+     "localized_name": "max_tokens",
+     "name": "max_tokens",
+     "type": "INT",
+     "widget": {
+      "name": "max_tokens"
+     },
+     "link": null
+    },
+    {
+     "label": "temperature",
+     "localized_name": "temperature",
+     "name": "temperature",
+     "type": "FLOAT",
+     "widget": {
+      "name": "temperature"
+     },
+     "link": null
+    },
+    {
+     "label": "top_p",
+     "localized_name": "top_p",
+     "name": "top_p",
+     "type": "FLOAT",
+     "widget": {
+      "name": "top_p"
+     },
+     "link": null
+    },
+    {
+     "label": "top_k",
+     "localized_name": "top_k",
+     "name": "top_k",
+     "type": "INT",
+     "widget": {
+      "name": "top_k"
+     },
+     "link": null
+    },
+    {
+     "label": "repeat_penalty",
+     "localized_name": "repeat_penalty",
+     "name": "repeat_penalty",
+     "type": "FLOAT",
+     "widget": {
+      "name": "repeat_penalty"
+     },
+     "link": null
+    },
+    {
+     "label": "frequency_penalty",
+     "localized_name": "frequency_penalty",
+     "name": "frequency_penalty",
+     "type": "FLOAT",
+     "widget": {
+      "name": "frequency_penalty"
+     },
+     "link": null
+    },
+    {
+     "label": "presence_penalty",
+     "localized_name": "presence_penalty",
+     "name": "presence_penalty",
+     "type": "FLOAT",
+     "widget": {
+      "name": "presence_penalty"
+     },
+     "link": null
+    },
+    {
+     "label": "seed",
+     "localized_name": "seed",
+     "name": "seed",
+     "type": "INT",
+     "widget": {
+      "name": "seed"
+     },
+     "link": null
+    },
+    {
+     "label": "auto_unload",
+     "localized_name": "auto_unload",
+     "name": "auto_unload",
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "auto_unload"
+     },
+     "link": null
+    },
+    {
+     "label": "video_max_frames",
+     "localized_name": "video_max_frames",
+     "name": "video_max_frames",
+     "type": "INT",
+     "widget": {
+      "name": "video_max_frames"
+     },
+     "link": null
+    },
+    {
+     "label": "audio_mode",
+     "localized_name": "audio_mode",
+     "name": "audio_mode",
+     "type": "COMBO",
+     "widget": {
+      "name": "audio_mode"
+     },
+     "link": null
+    },
+    {
+     "label": "whisper_device",
+     "localized_name": "whisper_device",
+     "name": "whisper_device",
+     "type": "COMBO",
+     "widget": {
+      "name": "whisper_device"
+     },
+     "link": null
+    },
+    {
+     "label": "whisper_language",
+     "localized_name": "whisper_language",
+     "name": "whisper_language",
+     "type": "COMBO",
+     "widget": {
+      "name": "whisper_language"
+     },
+     "link": null
+    },
+    {
+     "label": "image_1",
+     "localized_name": "image_1",
+     "name": "image_1",
+     "shape": 7,
+     "type": "IMAGE",
+     "link": null
+    },
+    {
+     "label": "image_2",
+     "localized_name": "image_2",
+     "name": "image_2",
+     "shape": 7,
+     "type": "IMAGE",
+     "link": null
+    },
+    {
+     "label": "image_3",
+     "localized_name": "image_3",
+     "name": "image_3",
+     "shape": 7,
+     "type": "IMAGE",
+     "link": null
+    },
+    {
+     "label": "image_4",
+     "localized_name": "image_4",
+     "name": "image_4",
+     "shape": 7,
+     "type": "IMAGE",
+     "link": null
+    },
+    {
+     "label": "image_5",
+     "localized_name": "image_5",
+     "name": "image_5",
+     "shape": 7,
+     "type": "IMAGE",
+     "link": null
+    },
+    {
+     "label": "video_1",
+     "localized_name": "video_1",
+     "name": "video_1",
+     "shape": 7,
+     "type": "VIDEO",
+     "link": null
+    },
+    {
+     "label": "video_2",
+     "localized_name": "video_2",
+     "name": "video_2",
+     "shape": 7,
+     "type": "VIDEO",
+     "link": null
+    },
+    {
+     "label": "video_3",
+     "localized_name": "video_3",
+     "name": "video_3",
+     "shape": 7,
+     "type": "VIDEO",
+     "link": null
+    },
+    {
+     "label": "audio_1",
+     "localized_name": "audio_1",
+     "name": "audio_1",
+     "shape": 7,
+     "type": "AUDIO",
+     "link": null
+    },
+    {
+     "label": "audio_2",
+     "localized_name": "audio_2",
+     "name": "audio_2",
+     "shape": 7,
+     "type": "AUDIO",
+     "link": null
+    },
+    {
+     "label": "audio_3",
+     "localized_name": "audio_3",
+     "name": "audio_3",
+     "shape": 7,
+     "type": "AUDIO",
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "label": "text",
+     "localized_name": "text",
+     "name": "text",
+     "type": "STRING",
+     "links": [
+      6
+     ]
+    }
+   ],
+   "widgets_values": [
+    "",
+    "Analyze the input and generate a detailed description.",
+    12288,
+    0.7,
+    0.9,
+    20,
+    1,
+    0,
+    0,
+    205240783405320,
+    "randomize",
+    true,
+    8,
+    "本地ASR转写（推荐：兼容所有模型，提取字幕）",
+    "自动（Intel核显XPU优先，不占5090显存）",
+    "中文 (zh)"
+   ],
+   "widgets_values_named": {
+    "text": "",
+    "system_prompt": "Analyze the input and generate a detailed description.",
+    "max_tokens": 12288,
+    "temperature": 0.7,
+    "top_p": 0.9,
+    "top_k": 20,
+    "repeat_penalty": 1,
+    "frequency_penalty": 0,
+    "presence_penalty": 0,
+    "seed": 205240783405320,
+    "control_after_generate": "randomize",
+    "auto_unload": true,
+    "video_max_frames": 8,
+    "audio_mode": "本地ASR转写（推荐：兼容所有模型，提取字幕）",
+    "whisper_device": "自动（Intel核显XPU优先，不占5090显存）",
+    "whisper_language": "中文 (zh)"
+   },
+   "bgcolor": "rgba(0,0,0,0)"
+  },
+  {
+   "id": 11,
+   "type": "MuyeTextEditOutput",
+   "pos": [
+    1418.1175284594783,
+    -1098.324517374534
+   ],
+   "size": [
+    1542.7761501141192,
+    1085.6268095423093
+   ],
+   "flags": {},
+   "order": 98,
+   "mode": 4,
+   "properties": {
+    "enableTabs": false,
+    "tabWidth": 65,
+    "tabXOffset": 10,
+    "hasSecondTab": false,
+    "secondTabText": "Send Back",
+    "secondTabOffset": 80,
+    "secondTabWidth": 65,
+    "aux_id": "muyexiuluo/ComfyUI_Muye",
+    "ver": "d1b252d53c94470a5a024d70088016fe27dc2ebd",
+    "ue_properties": {
+     "widget_ue_connectable": {},
+     "version": "8.0.2",
+     "input_ue_unconnectable": {}
+    },
+    "Node name for S&R": "MuyeTextEditOutput"
+   },
+   "inputs": [
+    {
+     "label": "编辑文本",
+     "localized_name": "编辑文本",
+     "name": "编辑文本",
+     "type": "STRING",
+     "widget": {
+      "name": "编辑文本"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "label": "文本",
+     "localized_name": "文本",
+     "name": "文本",
+     "shape": 6,
+     "type": "STRING",
+     "links": []
+    }
+   ],
+   "widgets_values": [
+    "## 全局资产档案\n[音乐卡点基准]：127.96 BPM 实测 166.949 秒；拍长 0.4689 秒，小节 1.8756 秒；全曲 89 个下行首拍（首个 0.460 秒，末个 165.530 秒）。本版按电影工厂 CLIP 切分原则重切：每 CLIP 固定 12.000 秒硬窗，末镜按实际尾长 10.949 秒，共 14 段，脚本时长全部 ≤12.000 秒；镜内切点沿用原整拍绝对时刻（误差 0.0 毫秒），段内时间 = 绝对时刻 − 段首。人声活动检测 segment_count = 0，全曲无人声，14 段全程不开口、不说话、不唱歌。本版为 H3 官方六段可解析版本：分段标记为 ===== prompt_NN =====，每段六章节齐全，段内不出现 [Recommended duration]（该行只接受整数，会破坏毫秒级卡点），时长改为写进 summary 的 \"N.NNN seconds\" 句，由时长解析节点与 Librosa 卡点节点共同读取。\n\n[H3 帧对齐说明]：MiniMax H3 的画面帧数被强制对齐到 5+17k（24fps，步长 17 帧 = 0.708 秒），所以每段实际渲染帧数会大于脚本时长，多出的尾部需在剪辑线上按《卡点总表》裁掉。12.000 秒段对齐到 294 帧（12.250 秒，裁 0.250 秒）；末镜 10.949 秒对齐到 277 帧（11.542 秒，裁 0.593 秒）。各段实际帧数见下表。\n\n[角色档案]：\n柳香如@图1；女性年轻主播，净身高168厘米，身形纤细、腿长比例明显，黑色高马尾（发根碎发、马尾垂至肩胛），银色心形耳饰，自然淡妆，肤色细腻；白色无袖短款拉链上衣（肩侧黑红条纹、立领拉链、无外套），白色长袖套，白色百褶短裙配黑色腰带，白色及膝袜，黑色厚底鞋。\n伴舞·青@图2；23岁女性，净身高170厘米，银白色长直发垂至腰际、齐眉齐刘海，冰蓝色眼睛，黑色高领长袖修身上衣、黑色高腰微喇长裤、黑色厚底乐福鞋，左臂戴霓虹青色发光臂环（亮度稳定，扫亮前臂，并在湿地面与烟雾中形成一条青色反光带，作为画面第二光源与节拍参照），全程以侧脸、背影、肩线与手臂局部入镜为主，正脸仅在与柳香如@图1同框时以侧前45°以内短暂出现，规避正脸崩坏。\n伴舞·绯@图3；女性，黑色兜帽机能套装、黑色面罩遮住下半脸只露眼部，左臂戴霓虹品红色发光臂环，黑色厚底靴，全程以侧脸、背影或局部入镜，规避正脸崩坏（无参考图，由文字生成）。\n\n[道具档案]：\n手持霓虹灯管@图4；磨砂玻璃灯管长约60厘米，两根分别为霓虹青色与品红色，冷硬金属端盖，点亮时在烟雾与湿地面投下彩色反光，初始熄灭（无参考图，由文字生成）。\n金属折叠椅@图5；哑光黑色钢管折叠椅，约85厘米高，表面带细微划痕与冷光反射，初始收拢立在混凝土柱旁（无参考图，由文字生成）。\n手持烟雾棒@图6；圆柱形金属烟雾棒，点燃后喷出浓密的青色或品红色烟雾，初始未点燃、插在腰侧（无参考图，由文字生成）。\n\n[场景档案]：\n黑盒LED舞台@图7；纯黑封闭空间，顶部桁架装冷白聚光射灯，背景整面LED像素屏，地面深色高反光，薄雾浮动，无自然光（无参考图，由文字生成）。\n霓虹混凝土仓库@图8；开阔工业仓库，裸露混凝土墙与方柱，地面积水反光，顶部裸露管线与桁架，垂挂青色与品红霓虹灯管，烟雾弥漫（无参考图，由文字生成）。\n霓虹灯管走廊@图9；狭长室内走廊，两侧墙面垂直排列霓虹灯管，地面高反光镜面湿地，尽头隐没在彩色雾中（无参考图，由文字生成）。\n雨夜天台@图10；夜间高层建筑天台，湿滑地面布满水洼，围栏缠绕铁链，远处城市霓虹虚化，冷白月光与彩色远光交织，细雨斜落（无参考图，由文字生成）。\n\n[卡点总表]（脚本时长 / H3 实际帧，12.000 秒硬窗；镜内切点为绝对/段内）：\n段 | 绝对起止(s) | 脚本时长(s) | H3帧 | H3实际时长(s) | 尾部需裁(s) | 镜内切点（绝对/段内）\nC01 | 0.000 - 12.000 | 12.000 | 294 | 12.250 | 0.250 | 1.867/1.867；3.742/3.742；7.494/7.494；8.900/8.900\nC02 | 12.000 - 24.000 | 12.000 | 294 | 12.250 | 0.250 | 12.651/0.651；16.872/4.872；18.747/6.747；20.623/8.623\nC03 | 24.000 - 36.000 | 12.000 | 294 | 12.250 | 0.250 | 24.843/0.843；26.718/2.718；30.470/6.470；32.345/8.345；35.627/11.627\nC04 | 36.000 - 48.000 | 12.000 | 294 | 12.250 | 0.250 | 37.503/1.503；41.254/5.254；42.661/6.661；46.412/10.412\nC05 | 48.000 - 60.000 | 12.000 | 294 | 12.250 | 0.250 | 48.288/0.288；51.570/3.570；53.446/5.446；57.197/9.197；59.072/11.072\nC06 | 60.000 - 72.000 | 12.000 | 294 | 12.250 | 0.250 | 63.292/3.292；65.168/5.168；67.044/7.044；71.264/11.264\nC07 | 72.000 - 84.000 | 12.000 | 294 | 12.250 | 0.250 | 74.546/2.546；75.953/3.953；79.704/7.704；81.579/9.579\nC08 | 84.000 - 96.000 | 12.000 | 294 | 12.250 | 0.250 | 84.862/0.862；86.737/2.737；90.020/6.020；91.895/7.895；95.647/11.647\nC09 | 96.000 - 108.000 | 12.000 | 294 | 12.250 | 0.250 | 97.522/1.522；101.273/5.273；103.149/7.149；107.369/11.369\nC10 | 108.000 - 120.000 | 12.000 | 294 | 12.250 | 0.250 | 109.245/1.245；112.996/4.996；114.871/6.871；118.623/10.623\nC11 | 120.000 - 132.000 | 12.000 | 294 | 12.250 | 0.250 | 120.029/0.029；123.312/3.312；127.063/7.063；128.938/8.938；130.345/10.345\nC12 | 132.000 - 144.000 | 12.000 | 294 | 12.250 | 0.250 | 134.096/2.096；135.972/3.972；139.723/7.723；141.599/9.599\nC13 | 144.000 - 156.000 | 12.000 | 294 | 12.250 | 0.250 | 145.819/1.819；147.694/3.694；151.446/7.446；155.666/11.666\nC14 | 156.000 - 166.949 | 10.949 | 277 | 11.542 | 0.593 | 157.541/1.541；159.886/3.886；161.761/5.761；165.981/9.981\n\n[渲染顺序]：节点 481 的 seed 即 clip_index，从 1 起逐段 +1，跑到 14 为止；每段音频切片由 495 的 start_time_sec 累加得到，与上表绝对起点一一对应。\n\n[资产引用索引]（全片统一编号，分镜正文内一律使用此编号，不得改名）：\n@图1 柳香如（主播/主舞）｜@图2 伴舞·青｜@图3 伴舞·绯｜@图4 手持霓虹灯管｜@图5 金属折叠椅｜@图6 手持烟雾棒｜@图7 黑盒LED舞台｜@图8 霓虹混凝土仓库｜@图9 霓虹灯管走廊｜@图10 雨夜天台\n\n[分段资产引用总表]（与渲染顺序一一对应，按段喂图）：\nC01 → @图1、@图4、@图7\nC02 → @图1、@图2、@图3、@图7、@图8\nC03 → @图1、@图2、@图3、@图5、@图6、@图8\nC04 → @图1、@图2、@图3、@图4、@图5、@图7、@图8、@图9\nC05 → @图1、@图4、@图6、@图9、@图10\nC06 → @图1、@图6、@图8、@图10\nC07 → @图1、@图2、@图3、@图4、@图8、@图10\nC08 → @图1、@图2、@图3、@图5、@图8\nC09 → @图1、@图2、@图3、@图6、@图7\nC10 → @图1、@图2、@图3、@图4、@图6、@图7、@图9\nC11 → @图1、@图4、@图8、@图9\nC12 → @图1、@图2、@图3、@图6、@图8\nC13 → @图1、@图2、@图3、@图4、@图7、@图8\nC14 → @图1、@图2、@图3、@图7\n\n[人声分布总表]：全曲检测无人声片段（segment_count = 0），14 个 CLIP 全程【不唱】，不开口、不说话、不唱歌，嘴唇闭合。\nCLIP | 时间码 | 人声情况 | 开口判定\nC01 | 0:00.0-0:12.0 | 无人声 | 全程不开口\nC02 | 0:12.0-0:24.0 | 无人声 | 全程不开口\nC03 | 0:24.0-0:36.0 | 无人声 | 全程不开口\nC04 | 0:36.0-0:48.0 | 无人声 | 全程不开口\nC05 | 0:48.0-1:00.0 | 无人声 | 全程不开口\nC06 | 1:00.0-1:12.0 | 无人声 | 全程不开口\nC07 | 1:12.0-1:24.0 | 无人声 | 全程不开口\nC08 | 1:24.0-1:36.0 | 无人声 | 全程不开口\nC09 | 1:36.0-1:48.0 | 无人声 | 全程不开口\nC10 | 1:48.0-2:00.0 | 无人声 | 全程不开口\nC11 | 2:00.0-2:12.0 | 无人声 | 全程不开口\nC12 | 2:12.0-2:24.0 | 无人声 | 全程不开口\nC13 | 2:24.0-2:36.0 | 无人声 | 全程不开口\nC14 | 2:36.0-2:46.9 | 无人声 | 全程不开口\n\n===== 分镜列表开始 =====\n\n===== prompt_01 =====\nsubject_definitions:\n@图1 identifies Liu Xiangru (柳香如): a young female streamer, 168 cm, slim build with long legs, black hair in a high ponytail reaching her shoulder blades, silver heart-shaped earrings, light natural makeup with soft luminous skin, a white sleeveless cropped zip-up top with black-and-red shoulder stripes and a stand collar (no jacket), white long sleevelets, a white pleated mini skirt with a black belt, white knee-high socks and black chunky platform shoes.\n@图4 identifies the handheld neon batons (手持霓虹灯管): a pair of frosted-glass tubes about 60 cm long, one neon cyan and one magenta, with cold hard metal end caps, unlit at the start of the film, laying colored reflections across the smoke and the reflective floor once lit.\n@图7 identifies the Black Box LED Stage (黑盒LED舞台): a sealed pure-black space, cold white spotlights rigged on a top truss, a full-wall LED pixel screen as the background, dark high-reflectance floor with thin drifting haze, no natural light at all.\n\nsummary:\n[reference generation + audio reference] In the silent dark intro, spotlights and the LED pixel wall of @图7 ignite one by one on the bar lines while @图1 Liu Xiangru is revealed in stillness, then begins a low, controlled popping groove as the energy builds toward the first drop. This clip is 12.000 seconds of screen time, locked to a 12-second clip at 127.96 BPM in 4/4.\n\nretention_analysis:\n@图1 (appears in [Shot 1] to [Shot 5]): fully_preserved - black ponytail, white cropped zip-up top, white pleated skirt with black belt, white knee socks and black platform shoes retained exactly; only her body, hands and gaze move.\n@图4 (appears in [Shot 4] to [Shot 5]): fully_preserved - frosted glass tubes, cyan and magenta, metal end caps, still unlit.\n@图7 (appears in [Shot 1] to [Shot 5]): fully_preserved - black box volume, top truss spotlights, full-wall LED pixel screen, reflective floor and haze retained.\n\ndetailed_description:\nInk-black cinematic palette of @图7 with cold white hard light, deep shadows, floating dust and thin haze, high-contrast photography, restrained and anticipatory performance energy.\n[Shot 1] A close-up opens on pure darkness inside the Black Box LED Stage @图7; on the first detected downbeat a single cold spotlight ramps up and rakes across @图1 Liu Xiangru's dark brown eye and the edge of her black bangs, the camera pushing in with small amplitude at slow speed as her eyelid stays lowered, her first micro-bounce of the shoulders landing on the beat, ending as the light reaches her cheekbone.\n[Shot 2] At 00:01.867, the shot hard-cuts (straight cut) on the downbeat to a medium shot from a low angle. @图1 Liu Xiangru stands centered in a wide stance, arms relaxed at her sides; on each beat her knees bounce with a tight hip-hop groove while the LED pixel wall of @图7 ignites row by row in time, the camera pedestals up with medium amplitude following her rising chest, a sharp chest pop landing on the accent, ending as her chin lifts.\n[Shot 3] At 00:03.742, an insert cut on the downbeat jumps to an extreme close-up of @图1 Liu Xiangru's right hand and the black platform shoe beneath it, fingers twitching into a half-curl on the beat as the camera tilts up along her arm with small amplitude; a fingertip wave travels from wrist to knuckles following the rising melodic phrase, her thumbnail grazing the reflective floor of @图7, ending on a closed fist.\n[Shot 4] At 00:07.494, a match cut on the circular shape transitions to a medium close-up of @图1 Liu Xiangru's upper body. The remaining momentum of the fist rolls her shoulder backward, carrying a smooth arm wave from fingertip to shoulder as the melodic phrase rises; the unlit neon batons @图4 lift into frame at her side, the camera arcing around her with medium amplitude at slow speed, her gaze still low, ending as the wave reaches her neck.\n[Shot 5] At 00:08.900, a flash cut on the accent snaps to a high-occupancy full-body shot from a low angle, her figure filling most of the vertical frame. On the downbeat @图1 Liu Xiangru drops into a deep knee bend while both arms fold into sharp right-angle tutting frames, the neon batons @图4 held low and still dark in her fist, the camera pedestals down with her then holds static at the bottom; she dime-stops on the beat and begins a slow rise, the LED wall of @图7 flaring behind her, ending halfway up the rise with a held geometric pose.\n\noverall_soundscape:\nAll audio is supplied externally by the user's audio workflow; the model must not generate any dialogue, sound effects, ambient noise, or music. Performance visuals only. @图1 Liu Xiangru keeps her lips closed throughout, not speaking, not singing.\nnon_diegetic_music: N/A\n\n===== prompt_02 =====\nsubject_definitions:\n@图1 identifies Liu Xiangru: same young female streamer, 168 cm, black high ponytail, white cropped zip-up top with black-and-red shoulder stripes, white pleated mini skirt with black belt, white knee socks and black platform shoes.\n@图2 identifies Qing: a 23-year-old female dancer, 170 cm, slim upright build, waist-length straight silver-white hair with blunt bangs, ice-blue eyes, black turtleneck long-sleeve fitted top, black high-waisted flare trousers, black chunky loafers and a glowing cyan armband on her left arm whose steady light rims her forearm and lays a cyan reflection band across the wet floor and drifting smoke, framed mainly in profile, back view or partial shots, her face shown only briefly within 45 degrees when she shares the frame.\n@图3 identifies Fei: a female dancer in a black hooded techwear suit, a black face mask covering the lower half of her face so only her eyes are visible, a glowing magenta armband on her left arm, black platform boots, framed in profile, back view or partial shots, her full face never shown.\n@图7 identifies the Black Box LED Stage: a sealed pure-black space, cold white truss spotlights, a full-wall LED pixel screen over a dark reflective floor with thin haze.\n@图8 identifies the Neon Concrete Warehouse (霓虹混凝土仓库): an open industrial warehouse, exposed concrete walls and square columns, standing water on the floor throwing long reflections, bare pipes and trusses overhead, hanging cyan and magenta neon tubes, thick drifting smoke.\n\nsummary:\n[reference generation + audio reference] The intro charge resolves in the black LED stage, then on the first heavy drop @图1 Liu Xiangru erupts into a high-energy urban popping routine in the neon warehouse, as @图2 Qing and @图3 Fei enter in formation with cannon ripples and synchronized hits, every strike and cut landing on the downbeat. This clip is 12.000 seconds of screen time, locked to a 12-second clip at 127.96 BPM in 4/4.\n\nretention_analysis:\n@图1 (appears in [Shot 1] to [Shot 6]): fully_preserved - black ponytail and white zip-up top with pleated skirt retained; hair swings with the motion but identity stays fixed.\n@图2 (appears in [Shot 3], [Shot 5]): fully_preserved - silver-white hair and cyan armband retained; framed in profile or partial view.\n@图3 (appears in [Shot 3], [Shot 5]): fully_preserved - black hood, black face mask, magenta armband and black platform boots retained; face never shown beyond the eyes.\n@图7 (appears in [Shot 1] to [Shot 2]): fully_preserved - black box volume and LED pixel wall retained at the opening.\n@图8 (appears in [Shot 3] to [Shot 6]): fully_preserved - concrete walls and columns, standing water, exposed trusses, hanging neon tubes and smoke retained.\n\ndetailed_description:\nCold black-box key of @图7 giving way to hard high-contrast lighting inside @图8 with cyan and magenta neon spilling across wet concrete, thick colored haze, aggressive dynamic photography, maximum-impact sharp performance energy.\n[Shot 1] Carrying over the held geometric pose from the prior clip, @图1 Liu Xiangru finishes the slow rise halfway up inside @图7, the unlit neon batons still folded at her sides, the LED pixel wall flaring behind her; she holds the coiled stance for a beat, shoulders packed tight, ending as her weight settles into the next bounce.\n[Shot 2] At 00:00.651, a reaction cut on the downbeat returns to a close-up of @图1 Liu Xiangru's face against the LED pixel wall of @图7. Her lashes, lowered through the intro, lift on the beat as her dark brown eyes snap into focus and lock onto the lens, one brow arching faintly; the camera pushes in with small amplitude at slow speed, her jaw setting with a faint exhale through the nose as the energy gathers, ending on a held, charged stare a beat before the drop.\n[Shot 3] At 00:04.872, a high-occupancy full-body shot opens on @图1 Liu Xiangru in the Neon Concrete Warehouse @图8, body filling the frame, feet planted wide between two concrete pillars. On the global downbeat where the beat drops, she unleashes a full-body hit, every muscle snapping tight for a frame as the camera pushes in fast with medium amplitude and shakes slightly; @图2 Qing and @图3 Fei stand half a step behind her in a V formation, and on the next beat all three bounce low together, Liu Xiangru's head snapping up to glare into the lens, ending in a locked wide stance.\n[Shot 4] At 00:06.747, a match-on-action cut on the downbeat moves to a close-up from a side angle. The same downward arm strike continues across the cut without stuttering; @图1 Liu Xiangru's forearm cuts through the neon haze of @图8 as the camera trucks right with medium amplitude at fast speed, a forearm pop ticking twice on the off-beats while her shoulder isolates forward on the accent, the black ponytail whipping across her cheek, ending on a bent-wrist lock.\n[Shot 5] At 00:08.623, a cross-cutting jump on the downbeat switches to a medium shot facing the trio. @图2 Qing and @图3 Fei ripple a cannon from left to right, each dancer popping the same arm frame one beat apart while @图1 Liu Xiangru holds the center groove; the camera pedestals up with medium amplitude as the wave passes, then on the accent Liu Xiangru fires a sharp chest pop that all three answer in unison, ending with three parallel right-angle arm frames.\n[Shot 6] The tail of the segment holds an extreme close-up of @图1 Liu Xiangru's face and shoulder in the neon haze of @图8. On the beat her jaw tightens and her eyes narrow to a cold focus, a single shoulder pop jolting the frame as the camera shakes slightly and pushes in small at fast speed; her lips stay sealed, breath controlled, two more quick hits ticking from chest to shoulder, ending on a rigid neck-tension hold that carries into the next clip.\n\noverall_soundscape:\nAll audio is supplied externally by the user's audio workflow; the model must not generate any dialogue, sound effects, ambient noise, or music. Performance visuals only. @图1 Liu Xiangru, @图2 Qing and @图3 Fei keep their lips closed throughout, not speaking, not singing.\nnon_diegetic_music: N/A\n\n===== prompt_03 =====\nsubject_definitions:\n@图1 identifies Liu Xiangru: same young female streamer, 168 cm, black high ponytail, white cropped zip-up top, white pleated mini skirt, white knee socks and black platform shoes.\n@图2 identifies Qing: 23-year-old dancer with waist-length silver-white hair and ice-blue eyes, black turtleneck top and flare trousers, a glowing cyan armband that rims her forearm and lays a cyan reflection band on the wet floor, seen in profile or partial framing, her face shown only briefly within 45 degrees.\n@图3 identifies Fei: female dancer in a black hooded techwear suit with a black face mask covering the lower half of her face, a glowing magenta armband on her left arm, black platform boots, seen only in profile, back view or partial framing.\n@图5 identifies the metal folding chair: a matte black steel-tube folding chair about 85 cm tall with fine surface scratches and cold specular highlights, folded and leaning against a concrete column before it is used.\n@图6 identifies the handheld smoke flare: a cylindrical metal smoke stick that blasts dense cyan or magenta smoke once ignited, carried unlit and slung at the hip before that.\n@图8 identifies the Neon Concrete Warehouse: open industrial volume with exposed concrete walls and columns, standing water on the floor, bare trusses overhead, hanging cyan and magenta neon tubes and thick smoke.\n\nsummary:\n[reference generation + audio reference] Through the one-bar fill and the second heavy drop, @图1 Liu Xiangru drives a hard popping phrase using the metal chair @图5 and tight formation work with @图2 Qing and @图3 Fei, a lit magenta flare @图6 blooming across the wet floor in the middle phrase. This clip is 12.000 seconds of screen time, locked to a 12-second clip at 127.96 BPM in 4/4.\n\nretention_analysis:\n@图1 (appears in [Shot 1] to [Shot 7]): fully_preserved - black ponytail and white zip-up top retained; only posture and facing change.\n@图2 (appears in [Shot 4], [Shot 5], [Shot 6]): fully_preserved - silver-white hair and cyan armband retained.\n@图3 (appears in [Shot 2], [Shot 3], [Shot 4], [Shot 6]): fully_preserved - black hood, face mask and magenta armband retained.\n@图5 (appears in [Shot 4] to [Shot 6]): fully_preserved - matte black steel tube frame, 85 cm height, fine scratches and cold highlights retained through open, plant and close.\n@图6 (appears in [Shot 2]): fully_preserved - cylindrical metal body, ignited magenta output.\n@图8 (appears in [Shot 1] to [Shot 7]): fully_preserved - concrete columns, standing water, neon tubes and smoke retained.\n\ndetailed_description:\nCyan and magenta neon hard light over the wet concrete of @图8, thick colored haze around the lit flare, a brief thinning of the smoke during the fill then a renewed flare on the drop, crisp dynamic photography, sharp and propulsive energy.\n[Shot 1] The rigid neck-tension hold from the prior clip resolves as two more quick hits tick from @图1 Liu Xiangru's chest to her shoulder in the warehouse @图8, her narrowed eyes holding the lens through the neon haze, ending as the phrase pulls back into the fill.\n[Shot 2] At 00:00.843, a match cut on the vertical neon line of @图8 transitions to a medium shot from behind a low angle. @图3 Fei raises a lit magenta smoke flare @图6 on the downbeat, colored smoke blooming across the wet floor as @图1 Liu Xiangru glides in a smooth side-slide, the camera trucks left to match her lateral sweep and keep her centered; she spins into a quick turn that lands on the accent, @图2 Qing and @图3 Fei mirroring her, ending in a staggered three-level pose.\n[Shot 3] At 00:02.718, a reaction cut on the downbeat returns to a close-up of @图1 Liu Xiangru's face through drifting magenta smoke from the flare @图6. Her eyes hold the lens as the corner of her mouth gives one faint, sharp lift on the beat, then she bites the tension away with a slight exhale; the camera holds a breathing handheld rhythm, the next hit already coiling in her shoulders, ending as her posture tightens forward.\n[Shot 4] At 00:06.470, a medium shot opens on @图1 Liu Xiangru mid-phrase in the warehouse @图8, her last hit still coiled. During the short fill she slows into a controlled body roll, the energy pulling back as the camera pushes in with small amplitude at slow speed, her hand sweeping down toward the folded metal chair @图5 while @图2 Qing and @图3 Fei hold their coiled half-step behind her in the smoke; on the final pickup beat her shoulders tense and her eyes lift, ending coiled low.\n[Shot 5] At 00:08.345, a flash cut on the downbeat of the second drop snaps to a close-up from a low angle. On the beat @图1 Liu Xiangru snaps the folding chair @图5 open with a sharp strike, the camera shaking slightly and pushing in fast as her free hand hits a pop above the chair back; @图2 Qing and @图3 Fei hit behind her, two quick ticks landing on the off-beats, ending on a rigid arm frame over the chair @图5.\n[Shot 6] At 00:11.627, a match-on-action cut on the downbeat moves to a high-occupancy full-body shot from the opposite side. The same arm frame continues across the cut as @图1 Liu Xiangru plants the chair @图5 and circles one step around it, the camera arcing around her with large amplitude at medium speed; on the accent she drops to a half-crouch behind the chair back, forearms resting on it, then dime-stops, the neon of @图8 reflecting in the puddle, ending in the low pose that carries into the next clip.\n[Shot 7] The head of the next beat opens on an extreme close-up of @图1 Liu Xiangru's eyes over the metal edge of the chair @图5, her gaze already flicking upward on the beat, the camera beginning to tilt up following it; the full eye-and-wave beat resolves in the following clip.\n\noverall_soundscape:\nAll audio is supplied externally by the user's audio workflow; the model must not generate any dialogue, sound effects, ambient noise, or music. Performance visuals only. @图1 Liu Xiangru, @图2 Qing and @图3 Fei keep their lips closed throughout, not speaking, not singing.\nnon_diegetic_music: N/A\n\n===== prompt_04 =====\nsubject_definitions:\n@图1 identifies Liu Xiangru: same young female streamer, 168 cm, black high ponytail, white cropped zip-up top, pleated skirt, knee socks and platform shoes.\n@图2 identifies Qing: 23-year-old dancer with waist-length silver-white hair and ice-blue eyes, black turtleneck top and flare trousers, glowing cyan armband, seen in profile or partial framing.\n@图3 identifies Fei: female dancer in black hooded techwear suit, black face mask, glowing magenta armband, black platform boots, seen in profile or partial framing.\n@图4 identifies the handheld neon batons: a pair of frosted-glass tubes about 60 cm long, one neon cyan and one magenta, with cold hard metal end caps, fully lit through the corridor section and drawing parallel vertical reflections in the floor.\n@图5 identifies the metal folding chair: matte black steel-tube frame, 85 cm tall, fine scratches and cold highlights, swung closed in this section.\n@图7 identifies the Black Box LED Stage: sealed pure-black space, cold white truss spotlights, full-wall LED pixel screen over a dark reflective floor.\n@图8 identifies the Neon Concrete Warehouse: open industrial volume, exposed concrete walls and columns, standing water, bare trusses, hanging cyan and magenta neon tubes and smoke.\n@图9 identifies the Neon Tube Corridor (霓虹灯管走廊): a narrow indoor corridor with vertical neon tubes lining both walls, a mirror-wet high-reflectance floor, the far end swallowed in colored fog.\n\nsummary:\n[reference generation + audio reference] The warehouse phrase closes with the chair swung shut and a hard wipe out into the black LED stage; as the beat breaks down, @图1 Liu Xiangru moves alone into the neon corridor, the hard hits giving way to slow melodic waves, glides and sustained poses with slow-motion texture and intimate close details. This clip is 12.000 seconds of screen time, locked to a 12-second clip at 127.96 BPM in 4/4.\n\nretention_analysis:\n@图1 (appears in [Shot 1] to [Shot 6]): fully_preserved - black ponytail and white outfit retained; movement becomes slower and more fluid after the location change.\n@图2 (appears in [Shot 2]): fully_preserved - silver-white hair and cyan armband retained.\n@图3 (appears in [Shot 2]): fully_preserved - black hood, face mask and magenta armband retained.\n@图4 (appears in [Shot 6]): fully_preserved - frosted tubes, cyan and magenta, metal end caps, both lit.\n@图5 (appears in [Shot 1] to [Shot 2]): fully_preserved - matte black frame, closed and carried out of frame.\n@图7 (appears in [Shot 3]): fully_preserved - black box volume and LED pixel wall retained at the location change.\n@图8 (appears in [Shot 1] to [Shot 2]): fully_preserved - concrete columns, standing water, neon tubes and smoke retained before the wipe.\n@图9 (appears in [Shot 4] to [Shot 6]): fully_preserved - vertical wall tubes, mirror floor and colored fog retained.\n\ndetailed_description:\nCyan and magenta neon hard light over the wet concrete of @图8, a hard wipe into the colder black-and-white key of @图7, then saturated neon streaks over the dark mirror floor of @图9 with soft haze diffusing the light; slower cinematic photography with gentle contrast, fluid and suspended performance energy.\n[Shot 1] Carrying the low half-crouch behind the chair from the prior clip, an extreme close-up holds on @图1 Liu Xiangru's eyes over the metal edge of @图5. Her gaze flicks upward on the beat and the camera tilts up following it with small amplitude; a slow wave rolls across her visible shoulder as the melodic phrase rises, her brow softening for one suspended beat before the focus hardens, ending on a locked stare.\n[Shot 2] At 00:01.503, a match cut on the rectangular frame of the chair @图5 transitions to a medium shot. @图1 Liu Xiangru rises using the chair's remaining momentum, swinging it closed on the accent as @图2 Qing and @图3 Fei close in from both sides; the camera pedestals up with medium amplitude and trucks left slightly, all three landing a synchronized shoulder pop on the downbeat then sliding into a diagonal line, ending in sharp profile poses.\n[Shot 3] At 00:05.254, a wipe on the downbeat (a hard vertical sweep like a fast editing wipe) transitions to a close-up of @图1 Liu Xiangru now inside the Black Box LED Stage @图7, the LED pixel wall glowing behind her. Her head turns into the new space on the beat, the camera holding static for a half beat then breathing handheld; one faint exhale and a focused, unsmiling look mark the section's close, ending as she begins to settle into a lower groove.\n[Shot 4] At 00:06.661, a high-occupancy full-body shot opens on @图1 Liu Xiangru at the near end of the Neon Tube Corridor @图9, the last hard hit of the prior section landing on the downbeat; she holds a tight pose for a beat as the camera pedestals down with small amplitude, then on the next beat the tension releases and she begins a slow body roll, the camera pushing in at slow speed, ending as her shoulders relax.\n[Shot 5] At 00:10.412, an L-cut on the downbeat (the prior drive lingering under the new picture) moves to an extreme close-up of @图1 Liu Xiangru's hand grazing the mirror floor of @图9. Her fingertips trace the reflected neon as the camera tilts along the hand with small amplitude at slow speed; a slow arm wave follows the rising melodic phrase, rings of colored light sliding across her knuckles, ending as her hand lifts away.\n[Shot 6] The tail of the segment holds a medium close-up of @图1 Liu Xiangru's upper body against the vertical light lines of @图9. Both lit neon batons @图4 rise slowly in her hands, drawing parallel vertical lines as the camera trucks right with small amplitude at slow speed; her chest lifts with a breath pulse on the sustained phrase, the black ponytail falling forward, ending with the batons @图4 held high, which carries into the next clip.\n\noverall_soundscape:\nAll audio is supplied externally by the user's audio workflow; the model must not generate any dialogue, sound effects, ambient noise, or music. Performance visuals only. @图1 Liu Xiangru keeps her lips closed throughout, not speaking, not singing; @图2 Qing and @图3 Fei keep their lips closed in the shared shots.\nnon_diegetic_music: N/A\n\n===== prompt_05 =====\nsubject_definitions:\n@图1 identifies Liu Xiangru: same young female streamer, 168 cm, black high ponytail, white cropped zip-up top, pleated skirt, knee socks and black platform shoes.\n@图4 identifies the handheld neon batons: a pair of frosted-glass tubes about 60 cm long, one neon cyan and one magenta, cold hard metal end caps, lit through the corridor section.\n@图6 identifies the handheld smoke flare: a cylindrical metal smoke stick, unlit at the hip until it is raised, then blasting dense cyan smoke on the rooftop.\n@图9 identifies the Neon Tube Corridor: narrow indoor corridor, vertical neon tubes on both walls, mirror-wet floor, far end lost in colored fog.\n@图10 identifies the Rainy Night Rooftop (雨夜天台): a night rooftop on a high-rise, wet floor covered in puddles, a chain-wrapped railing, distant city neon reduced to bokeh, cold white moonlight mixed with colored city spill, fine slanted rain.\n\nsummary:\n[reference generation + audio reference] The slow corridor phrase closes on suspended neon poses, then alone on the rainy rooftop through the long build, @图1 Liu Xiangru dances slow melodic waves and isolations in the rain, tension rising bar by bar toward the next drop, with intimate rain-and-water details. This clip is 12.000 seconds of screen time, locked to a 12-second clip at 127.96 BPM in 4/4.\n\nretention_analysis:\n@图1 (appears in [Shot 1] to [Shot 7]): fully_preserved - black ponytail and white outfit retained, now soaked with rain after the location change.\n@图4 (appears in [Shot 1]): fully_preserved - frosted tubes, cyan and magenta, metal end caps, both lit, lowered out of frame after the opening beat.\n@图6 (appears in [Shot 6]): fully_preserved - metal cylinder body, ignited cyan output at the tail.\n@图9 (appears in [Shot 1] to [Shot 4]): fully_preserved - vertical wall tubes, mirror floor and colored fog retained before the location change.\n@图10 (appears in [Shot 5] to [Shot 7]): fully_preserved - puddled deck, chain railing, city bokeh, moonlight and slanted rain retained.\n\ndetailed_description:\nSaturated cyan and magenta neon of @图9 diffused over a mirror floor, giving way to cold blue moonlight over @图10 with faint magenta and cyan city spill, rain streaks and glistening puddles, moody high-contrast photography, slow coiling energy that steadily tightens.\n[Shot 1] Carrying the held-high batons from the prior clip, both lit neon batons @图4 remain raised in @图1 Liu Xiangru's hands against the vertical light lines of @图9 for the opening beat, parallel vertical reflections sliding down the mirror floor; her chest stays lifted on the sustained phrase, ending as the batons begin their slow sweep down.\n[Shot 2] At 00:00.288, a soft cross-dissolve on the phrase boundary drifts to an extreme close-up of @图1 Liu Xiangru's face in profile in @图9. Her lowered lashes rise slowly and her gaze travels down the corridor @图9 rather than to the lens, the camera holding a gentle breathing handheld rhythm; on the suspended note she tilts her head a fraction, the neon trembling in her iris, ending in a held, distant look.\n[Shot 3] At 00:03.570, a match-on-action cut on the downbeat moves to a medium close-up from the front in @图9. The batons @图4 sweep down in a slow arc that continues across the cut as @图1 Liu Xiangru glides one smooth side-step, the camera trucks left to match her at slow speed; a slow body roll follows the falling melody, the batons @图4 folding in toward her chest, ending in a soft curved pose.\n[Shot 4] At 00:05.446, a jump cut on the downbeat tightens to an extreme close-up of @图1 Liu Xiangru's mouth and jaw in @图9. Her lips part with one quiet controlled breath on the beat, then seal as her chin lifts faintly, the camera pushing in with small amplitude at slow speed; the calm stillness already hiding the next build, ending on the held line of her jaw.\n[Shot 5] At 00:09.197, a medium close-up opens on @图1 Liu Xiangru under the rooftop sky of @图10, rain threading past her. On the downbeat she begins a slow shoulder isolation, the camera holding a breathing handheld rhythm as one hand lifts to let rain run across her palm; a chest breath-pulse follows the rising melodic phrase, ending as her hand closes.\n[Shot 6] At 00:11.072, an insert cut on the downbeat drops to an extreme close-up of @图1 Liu Xiangru's platform shoe in a puddle of @图10, the sole tapping a slow circle as ripples distort the neon reflection; the camera tilts along the ankle with small amplitude at slow speed, a small foot pop landing on the accent, ending as the water steadies.\n[Shot 7] The head of the next beat opens on a medium close-up of her torso in @图10, the circular ripple's momentum already carrying a slow body roll up @图1 Liu Xiangru's spine as the melodic phrase rises; the full railing-glide beat resolves in the following clip.\n\noverall_soundscape:\nAll audio is supplied externally by the user's audio workflow; the model must not generate any dialogue, sound effects, ambient noise, or music. Performance visuals only. @图1 Liu Xiangru keeps her lips closed throughout, not speaking, not singing.\nnon_diegetic_music: N/A\n\n===== prompt_06 =====\nsubject_definitions:\n@图1 identifies Liu Xiangru: same young female streamer, 168 cm, black high ponytail, white cropped zip-up top, pleated skirt, knee socks and black platform shoes, soaked with rain.\n@图6 identifies the handheld smoke flare: cylindrical metal smoke stick, ignited cyan on the rooftop, then carried into the transition.\n@图8 identifies the Neon Concrete Warehouse: open industrial volume, exposed concrete walls and columns, standing water, exposed trusses, hanging cyan and magenta neon tubes and smoke, reached at the tail of this clip.\n@图10 identifies the Rainy Night Rooftop: night rooftop deck, puddles, chain railing, distant city bokeh, moonlight and fine slanted rain.\n\nsummary:\n[reference generation + audio reference] The rooftop build keeps tightening through slow waves, isolations and a raised cyan flare, @图1 Liu Xiangru coiling one beat before the impact; the tail of the clip winds through the last rising phrase at the frame edge of the warehouse transition. This clip is 12.000 seconds of screen time, locked to a 12-second clip at 127.96 BPM in 4/4.\n\nretention_analysis:\n@图1 (appears in [Shot 1] to [Shot 6]): fully_preserved - black ponytail and white outfit retained, rain-soaked through the rooftop section.\n@图6 (appears in [Shot 3] to [Shot 5]): fully_preserved - metal cylinder body, ignited cyan output.\n@图8 (appears in [Shot 6]): fully_preserved - colored smoke and neon flaring at the frame edge during the transition.\n@图10 (appears in [Shot 1] to [Shot 5]): fully_preserved - puddled deck, chain railing, city bokeh, moonlight and slanted rain retained before the transition.\n\ndetailed_description:\nCold blue moonlight over @图10 with rain streaks and glistening puddles, the cyan smoke of @图6 curling past the shoulder, moody high-contrast photography giving way to a colored frame-edge flare of @图8; slow coiling energy that steadily tightens toward the drop.\n[Shot 1] Carrying the torso body roll from the prior clip, the slow wave continues up @图1 Liu Xiangru's spine on the rooftop @图10 as the melodic phrase rises, the camera arcing around her with small amplitude at slow speed; her hands trace the chain railing of @图10 and glide along it, ending in a slight back-arch.\n[Shot 2] At 00:03.292, a reaction cut on the downbeat moves to an extreme close-up of @图1 Liu Xiangru's face, rain running off her black bangs. Her eyes open and lift toward the distant city of @图10 on the beat, the camera pushing in with small amplitude at slow speed; her brow sets with growing intent, one breath held a fraction longer, ending on a hardening focus.\n[Shot 3] At 00:05.168, a match-on-action cut on the downbeat opens to a high-occupancy full-body shot from a low angle. @图1 Liu Xiangru steps wide through the puddles of @图10 as the same turning motion continues, a lit cyan smoke flare @图6 raised in her hand while the camera pedestals up with medium amplitude; on the accent her movements start to sharpen, two quicker isolations snapping through chest then shoulder, ending in a wide coiled stance.\n[Shot 4] At 00:07.044, an eyeline-match cut on the downbeat returns to a medium close-up following her gaze off-frame. @图1 Liu Xiangru's stare locks on the unseen destination as the next drop approaches, the cyan smoke of @图6 curling past her shoulder, the camera trucking right with small amplitude at medium speed; her shoulders coil and her jaw tightens, rain flicking off her chin, ending one beat before the impact.\n[Shot 5] At 00:11.264, an extreme close-up opens on @图1 Liu Xiangru's eyes on the rain-dark rooftop @图10, coiled and still. On the final pickup beat the camera pushes in with small amplitude at fast speed, rain trembling on her lashes as the muscles around her eye tighten, ending a breath before the impact.\n[Shot 6] The head of the transition beat holds a medium close-up as @图1 Liu Xiangru's shoulders lift through the last rising phrase, the camera pedestaling up with small amplitude; the colored smoke of @图6 and the neon of @图8 begin to flare at the frame edge, her body winding tighter, ending on the downbeat of the drop that resolves in the following clip.\n\noverall_soundscape:\nAll audio is supplied externally by the user's audio workflow; the model must not generate any dialogue, sound effects, ambient noise, or music. Performance visuals only. @图1 Liu Xiangru keeps her lips closed throughout, not speaking, not singing.\nnon_diegetic_music: N/A\n\n===== prompt_07 =====\nsubject_definitions:\n@图1 identifies Liu Xiangru: same young female streamer, 168 cm, black high ponytail, white cropped zip-up top, pleated skirt, knee socks and black platform shoes.\n@图2 identifies Qing: 23-year-old dancer with waist-length silver-white hair and ice-blue eyes, black turtleneck top and flare trousers, glowing cyan armband, seen in profile or partial framing.\n@图3 identifies Fei: female dancer in black hooded techwear suit, black face mask, glowing magenta armband, black platform boots, seen in profile or partial framing.\n@图4 identifies the handheld neon batons: a pair of frosted-glass tubes about 60 cm long, one cyan and one magenta, metal end caps, lit in the warehouse section.\n@图8 identifies the Neon Concrete Warehouse: open industrial volume, exposed concrete walls and columns, standing water, exposed trusses, hanging cyan and magenta neon tubes and smoke.\n@图10 identifies the Rainy Night Rooftop: night rooftop deck, puddles, chain railing, distant city bokeh, moonlight and slanted rain, retained only in the opening transition beat.\n\nsummary:\n[reference generation + audio reference] The rooftop build reaches its peak and the heavy drop fires through a hard transition into the warehouse, where @图1 Liu Xiangru and @图2 Qing and @图3 Fei unleash synchronized popping hits and formation work on every downbeat, lit batons @图4 striking upward in the middle phrase. This clip is 12.000 seconds of screen time, locked to a 12-second clip at 127.96 BPM in 4/4.\n\nretention_analysis:\n@图1 (appears in [Shot 1] to [Shot 6]): fully_preserved - black ponytail and white outfit retained across the location change.\n@图2 (appears in [Shot 2], [Shot 4], [Shot 5]): fully_preserved - silver-white hair and cyan armband retained.\n@图3 (appears in [Shot 2], [Shot 4], [Shot 5]): fully_preserved - black hood, face mask, magenta armband and platform boots retained.\n@图4 (appears in [Shot 5]): fully_preserved - frosted tubes, cyan and magenta, metal end caps, lit.\n@图8 (appears in [Shot 2] to [Shot 6]): fully_preserved - concrete columns, standing water, trusses, neon tubes and smoke retained after the transition.\n@图10 (appears in [Shot 1]): fully_preserved - wet deck, railing, rain and city bokeh retained in the opening transition beat.\n\ndetailed_description:\nCold rooftop rain of @图10 giving way to the saturated cyan and magenta neon hard light of @图8, a sharp energy jump at the drop, aggressive dynamic photography, maximum-impact performance.\n[Shot 1] Carrying the wind-up from the prior clip, @图1 Liu Xiangru's shoulders lift through the last rising phrase at the rooftop edge of @图10, her body winding tighter as the colored smoke and warehouse neon of @图8 flare at the frame edge; she ends coiled on the downbeat of the drop, the burst transition resolving in the next shot.\n[Shot 2] At 00:02.546, a flash cut with a white-and-cyan burst on the downbeat of the drop snaps into the warehouse @图8 to a high-occupancy full-body shot, @图1 Liu Xiangru filling the frame. She fires a full-body hit on the beat as the camera shakes strongly and pushes in fast; @图2 Qing and @图3 Fei land on either side a beat later, all three bouncing low in a tight triangle, ending in a locked wide stance.\n[Shot 3] At 00:03.953, a match-on-action cut on the downbeat moves to a close-up from a side angle. @图1 Liu Xiangru's downward arm strike continues across the cut through the neon haze of @图8, the camera trucks right with medium amplitude at fast speed; two quick forearm pops tick on the off-beats and a head snap lands on the accent, the black ponytail whipping, ending on a bent-wrist lock.\n[Shot 4] At 00:07.704, a cross-cutting jump on the downbeat switches to a medium shot of the trio. @图2 Qing and @图3 Fei raise lit neon batons @图4 and strike them upward in unison on the beat as @图1 Liu Xiangru centers a sharp chest pop, the camera arcing around with medium amplitude at fast speed; a cannon ripple passes through all three, ending in parallel arm frames.\n[Shot 5] At 00:09.579, a reaction cut on the downbeat returns to a close-up of @图1 Liu Xiangru's face through drifting smoke of @图8. Her narrowed eyes hold the lens and her jaw sets on the beat, the camera holding static for a half beat then a slight push; the next hit already coiling at her shoulders, ending as her posture tightens forward.\n[Shot 6] The head of the next beat opens on a medium shot in the warehouse @图8, @图1 Liu Xiangru driving the tail of the prior drop and gliding low across the floor; she lands a sharp arm strike as the camera trucks left with medium amplitude at fast speed, @图2 Qing and @图3 Fei flanking her, two quick pops ticking through her shoulders, ending as the phrase begins to pull back and resolves in the following clip.\n\noverall_soundscape:\nAll audio is supplied externally by the user's audio workflow; the model must not generate any dialogue, sound effects, ambient noise, or music. Performance visuals only. @图1 Liu Xiangru, @图2 Qing and @图3 Fei keep their lips closed throughout, not speaking, not singing.\nnon_diegetic_music: N/A\n\n===== prompt_08 =====\nsubject_definitions:\n@图1 identifies Liu Xiangru: same young female streamer, 168 cm, black high ponytail, white cropped zip-up top, pleated skirt, knee socks and black platform shoes.\n@图2 identifies Qing: 23-year-old dancer with waist-length silver-white hair and ice-blue eyes, black turtleneck top and flare trousers, glowing cyan armband, seen in profile or partial framing.\n@图3 identifies Fei: female dancer in black hooded techwear suit, black face mask, glowing magenta armband, black platform boots, seen in profile or partial framing.\n@图5 identifies the metal folding chair: a matte black steel-tube folding chair about 85 cm tall with fine scratches and cold specular highlights, standing folded near the concrete columns.\n@图8 identifies the Neon Concrete Warehouse: open industrial volume, exposed concrete walls and columns, standing water, exposed trusses, hanging cyan and magenta neon tubes and smoke.\n\nsummary:\n[reference generation + audio reference] Through the one-bar fill and the next drop, @图1 Liu Xiangru and @图2 Qing and @图3 Fei sustain a hard warehouse phrase with glides, quick turns and stacked hits, the pull-back and re-eruption clearly mapped to the bars; a folded chair @图5 passes through a side close-up in the middle phrase. This clip is 12.000 seconds of screen time, locked to a 12-second clip at 127.96 BPM in 4/4.\n\nretention_analysis:\n@图1 (appears in [Shot 1] to [Shot 6]): fully_preserved - black ponytail and white outfit retained throughout.\n@图2 (appears in [Shot 3], [Shot 5]): fully_preserved - silver-white hair and cyan armband retained.\n@图3 (appears in [Shot 3], [Shot 5]): fully_preserved - black hood, face mask, magenta armband and platform boots retained.\n@图5 (appears in [Shot 4]): fully_preserved - matte black frame, folded, fine scratches and cold highlights retained.\n@图8 (appears in [Shot 1] to [Shot 6]): fully_preserved - concrete, standing water, trusses, neon tubes and smoke retained.\n\ndetailed_description:\nNeon hard light over the wet concrete of @图8, smoke thinning briefly during the fill then surging again, crisp high-contrast photography, relentless propulsive energy with one deliberate pull-back.\n[Shot 1] Carrying the low glide and arm strike from the prior clip, @图1 Liu Xiangru continues the tail of the prior drop in the warehouse @图8, two quick pops ticking through her shoulders; her movements then slow as the phrase begins to pull back, ending coiled at the edge of the fill.\n[Shot 2] At 00:00.862, a match-on-action cut on the downbeat moves to a close-up from a low angle. The same glide continues across the cut while @图1 Liu Xiangru's movements slow into a controlled wave during the fill, the camera pushing in with small amplitude at slow speed; the neon of @图8 softens across her black ponytail, one breath-pulse rising and falling, ending coiled and still.\n[Shot 3] At 00:02.737, a flash cut on the downbeat of the re-eruption snaps to a medium shot of the full formation. All three hit in unison on the beat, the camera shaking slightly and pedestaling up with medium amplitude; @图1 Liu Xiangru fires a quick turn that lands on the accent while @图2 Qing and @图3 Fei mirror the opposite way, ending in a sharp diagonal pose.\n[Shot 4] At 00:06.020, a match cut on the moving arm line transitions to a close-up from the side. @图1 Liu Xiangru's arm sweeps past the folded chair @图5 in a smooth arc following the rising phrase, the camera arcing around with small amplitude at medium speed; a forearm isolation ticks three times on the off-beats, then a head snap lands hard, ending on a locked wrist.\n[Shot 5] At 00:07.895, a cross-cutting jump on the downbeat switches to a medium shot facing the trio. A cannon ripple travels from @图2 Qing through @图1 Liu Xiangru to @图3 Fei, each popping the same frame one beat apart, the camera trucking right with medium amplitude at fast speed; on the final accent all three chest-pop together and slide into a V, ending in synchronized poses.\n[Shot 6] The tail of the segment holds an extreme close-up of @图1 Liu Xiangru's eyes. The next bar's drive leads the picture as her stare hardens on the beat, the camera pushing in small at fast speed with a faint shake; two quick hits tense at the edge of her jaw, ending on a cold unblinking hold that carries into the next clip.\n\noverall_soundscape:\nAll audio is supplied externally by the user's audio workflow; the model must not generate any dialogue, sound effects, ambient noise, or music. Performance visuals only. @图1 Liu Xiangru, @图2 Qing and @图3 Fei keep their lips closed throughout, not speaking, not singing.\nnon_diegetic_music: N/A\n\n===== prompt_09 =====\nsubject_definitions:\n@图1 identifies Liu Xiangru: same young female streamer, 168 cm, black high ponytail, white cropped zip-up top, pleated skirt, knee socks and black platform shoes.\n@图2 identifies Qing: 23-year-old dancer with waist-length silver-white hair and ice-blue eyes, black turtleneck top and flare trousers, glowing cyan armband, seen in profile or partial framing.\n@图3 identifies Fei: female dancer in black hooded techwear suit, black face mask, glowing magenta armband, black platform boots, seen in profile or partial framing.\n@图6 identifies the handheld smoke flare: a cylindrical metal smoke stick that blasts dense cyan or magenta smoke once ignited, both flares lit in the tail of this clip.\n@图7 identifies the Black Box LED Stage: a sealed pure-black space, cold white spotlights on a top truss, a full-wall LED pixel screen behind the performers, dark high-reflectance floor with thin haze, no natural light.\n\nsummary:\n[reference generation + audio reference] Under moving spotlights on the black LED stage, @图1 Liu Xiangru leads the tail of one drop and, after a tight fill, detonates the next with @图2 Qing and @图3 Fei in a flare-lit, high-contrast formation; the lit armbands snap upward at the very end. This clip is 12.000 seconds of screen time, locked to a 12-second clip at 127.96 BPM in 4/4.\n\nretention_analysis:\n@图1 (appears in [Shot 1] to [Shot 6]): fully_preserved - black ponytail and white outfit retained under the stage lights.\n@图2 (appears in [Shot 2], [Shot 5]): fully_preserved - silver-white hair and cyan armband retained.\n@图3 (appears in [Shot 5]): fully_preserved - black hood, face mask, magenta armband and platform boots retained.\n@图6 (appears in [Shot 5] to [Shot 6]): fully_preserved - metal cylinder body, both flares ignited, cyan and magenta output.\n@图7 (appears in [Shot 1] to [Shot 6]): fully_preserved - black box volume, truss spotlights, LED pixel wall and haze retained.\n\ndetailed_description:\nCold white spotlights of @图7 cutting through dark haze with cyan and magenta LED accents, hard beam edges and strong reflections, dramatic dynamic photography, high energy with a taut fill at the center.\n[Shot 1] The cold unblinking hold from the prior clip resolves as two quick hits tense at the edge of @图1 Liu Xiangru's jaw, her stare hardening in the dark warehouse frame for a single beat before the scene hands over to the stage.\n[Shot 2] At 00:01.522, a medium close-up opens on @图1 Liu Xiangru inside a single spotlight cone of @图7 with @图2 Qing held in shadow at the edge of the beam, finishing the prior phrase. On the downbeat she lands a clean shoulder pop as the camera pushes in with small amplitude at medium speed, the LED wall of @图7 pulsing behind her; a slow arm wave follows the falling phrase, ending as the light narrows.\n[Shot 3] At 00:05.273, a match cut on the circular spotlight pool of @图7 transitions to a high-occupancy full-body shot from a low angle. On the downbeat @图1 Liu Xiangru holds a low groove through the fill, the camera pedestaling down with small amplitude at slow speed while her knees bounce tightly; one hand dime-stops at her chest, tension gathering in the dark, ending coiled at the bottom.\n[Shot 4] At 00:07.149, a flash cut on the downbeat of the new drop snaps to an extreme close-up of @图1 Liu Xiangru's face as the spotlights of @图7 flare. Her eyes snap open on the beat and the camera shakes slightly, pushing in fast; a sharp jaw-tension hit and a single head jolt land on the accent, ending on a hard glare.\n[Shot 5] At 00:11.369, a match-on-action cut on the downbeat moves to a medium close-up from the side. The same arm strike of @图1 Liu Xiangru continues across the cut as @图2 Qing and @图3 Fei light both smoke flares @图6, the camera trucking right with medium amplitude at fast speed through the colored smoke; two quick forearm pops tick on the off-beats, ending on a locked frame.\n[Shot 6] The head of the next beat opens on an extreme close-up of the two glowing armbands - cyan on @图2 Qing's left forearm, magenta on @图3 Fei's - snapping upward in unison, their colored light sliding across @图1 Liu Xiangru's white zip-up top; the trio chest-pop and staggered pose resolve in the following clip.\n\noverall_soundscape:\nAll audio is supplied externally by the user's audio workflow; the model must not generate any dialogue, sound effects, ambient noise, or music. Performance visuals only. @图1 Liu Xiangru, @图2 Qing and @图3 Fei keep their lips closed throughout, not speaking, not singing.\nnon_diegetic_music: N/A\n\n===== prompt_10 =====\nsubject_definitions:\n@图1 identifies Liu Xiangru: same young female streamer, 168 cm, black high ponytail, white cropped zip-up top, pleated skirt, knee socks and black platform shoes.\n@图2 identifies Qing: 23-year-old dancer with waist-length silver-white hair and ice-blue eyes, black turtleneck top and flare trousers, glowing cyan armband, seen in profile or partial framing.\n@图3 identifies Fei: female dancer in black hooded techwear suit, black face mask, glowing magenta armband, black platform boots, seen in profile or partial framing.\n@图4 identifies the handheld neon batons: a pair of frosted-glass tubes about 60 cm long, one cyan and one magenta, metal end caps, lit in the corridor section.\n@图6 identifies the handheld smoke flare: cylindrical metal smoke stick, both flares ignited at the opening of this clip, cyan and magenta smoke swirling through the beams.\n@图7 identifies the Black Box LED Stage: sealed pure-black space, truss spotlights, LED pixel wall and haze, retained in the opening transition.\n@图9 identifies the Neon Tube Corridor: narrow indoor corridor, vertical neon tubes on both walls, mirror-wet floor, far end lost in colored fog.\n\nsummary:\n[reference generation + audio reference] The flare-lit stage formation closes on a charged hold, then the last hard hits dissolve into the long break in the neon corridor, where @图1 Liu Xiangru dances alone with slow waves, glides and suspended poses, the stillness slowly rebuilding pressure toward the final drop. This clip is 12.000 seconds of screen time, locked to a 12-second clip at 127.96 BPM in 4/4.\n\nretention_analysis:\n@图1 (appears in [Shot 1] to [Shot 6]): fully_preserved - black ponytail and white outfit retained, movement turning fluid and slow after the location change.\n@图2 (appears in [Shot 1]): fully_preserved - silver-white hair and cyan armband retained.\n@图3 (appears in [Shot 1]): fully_preserved - black hood, face mask and magenta armband retained.\n@图4 (appears in [Shot 5]): fully_preserved - frosted tubes, cyan and magenta, metal end caps, lit.\n@图6 (appears in [Shot 1] to [Shot 2]): fully_preserved - metal cylinder body, both flares ignited, smoke drifting out of frame.\n@图7 (appears in [Shot 1] to [Shot 2]): fully_preserved - black box volume, spotlights, LED wall and haze retained before the cut.\n@图9 (appears in [Shot 3] to [Shot 6]): fully_preserved - vertical wall tubes, mirror floor and colored fog retained.\n\ndetailed_description:\nColored smoke of @图6 swirling through the beam shafts of @图7, giving way to cyan and magenta neon of @图9 diffused in haze over a mirror floor; softer contrast and slower tempo, cinematic photography, suspended, breath-led energy with a subtle tightening toward the end.\n[Shot 1] Carrying the upward armband snap from the prior clip, the camera pulls out fast to a medium shot as the trio @图1 @图2 @图3 chest-pops together on the accent in @图7, the white fabric flashing once as the neon sweeps past, smoke of @图6 swirling through the beam shafts, ending in a staggered three-level pose.\n[Shot 2] At 00:01.245, a reaction cut on the downbeat returns to a medium close-up of @图1 Liu Xiangru's upper body. Her gaze holds the lens through the last drifting smoke of @图6 as she draws a slow arm back into a ready coil, the camera holding a breathing handheld rhythm; the energy stays charged rather than relaxing, ending as her shoulder tightens for the next phrase.\n[Shot 3] At 00:04.996, a high-occupancy full-body shot opens on @图1 Liu Xiangru at the entrance of the Neon Tube Corridor @图9, the final hard hit of the prior drop landing on the downbeat; she holds the pose a beat as the camera pedestals down with small amplitude, then releases into a slow body roll on the next beat, the camera pushing in at slow speed, ending as her shoulders soften.\n[Shot 4] At 00:06.871, an L-cut on the downbeat drifts to an extreme close-up of @图1 Liu Xiangru's hand on the mirror floor of @图9, fingertips tracing the reflected neon as the camera tilts along the hand at slow speed; a slow arm wave follows the rising phrase, ending as her fingers lift.\n[Shot 5] At 00:10.623, a match cut on the vertical light lines of @图9 transitions to a medium shot. On the downbeat both lit batons @图4 rise in a slow symmetrical arc, the camera arcing around her with small amplitude at slow speed; a breath-pulse lifts her chest on the sustained note, ending with the batons @图4 held high.\n[Shot 6] The head of the next beat opens on an extreme close-up of @图1 Liu Xiangru's face in profile in @图9, lashes lowered then rising as her gaze travels down the hall; the distant, focusing look resolves in the following clip.\n\noverall_soundscape:\nAll audio is supplied externally by the user's audio workflow; the model must not generate any dialogue, sound effects, ambient noise, or music. Performance visuals only. @图1 Liu Xiangru, @图2 Qing and @图3 Fei keep their lips closed throughout, not speaking, not singing.\nnon_diegetic_music: N/A\n\n===== prompt_11 =====\nsubject_definitions:\n@图1 identifies Liu Xiangru: same young female streamer, 168 cm, black high ponytail, white cropped zip-up top, pleated skirt, knee socks and black platform shoes.\n@图4 identifies the handheld neon batons: a pair of frosted-glass tubes about 60 cm long, one cyan and one magenta, metal end caps, lit through the corridor build.\n@图8 identifies the Neon Concrete Warehouse: open industrial volume, exposed concrete walls and columns, standing water, exposed trusses, hanging cyan and magenta neon tubes and smoke, reached at the tail of this clip.\n@图9 identifies the Neon Tube Corridor: narrow indoor corridor, vertical neon tubes on both walls, mirror-wet floor, far end lost in colored fog, retained before the cut.\n\nsummary:\n[reference generation + audio reference] The corridor build tightens from slow waves into sharper isolations, @图1 Liu Xiangru winding through the final build bars; the head of the final drop preps a deep crouch in the corridor, and the bright burst transition toward the warehouse begins at the very end. This clip is 12.000 seconds of screen time, locked to a 12-second clip at 127.96 BPM in 4/4.\n\nretention_analysis:\n@图1 (appears in [Shot 1] to [Shot 7]): fully_preserved - black ponytail and white outfit retained across the building tension.\n@图4 (appears in [Shot 2]): fully_preserved - frosted tubes, cyan and magenta, metal end caps, lit, swept down out of frame.\n@图8 (appears in [Shot 7]): fully_preserved - shadows and neon haze of the warehouse entering at the burst transition.\n@图9 (appears in [Shot 1] to [Shot 6]): fully_preserved - wall tubes, mirror floor and colored haze retained before the cut.\n\ndetailed_description:\nColored corridor haze of @图9 with trembling neon reflections on the mirror floor, contrast rising as the isolations sharpen, aggressive building tension that peaks in the deep crouch; the bright cyan-white burst at the tail opens toward the hard neon and deep shadow of @图8.\n[Shot 1] Carrying the profile face close-up from the prior clip, @图1 Liu Xiangru's gaze travels down the hall of @图9, the neon trembling in her iris through the suspended note, ending on a distant, focusing look.\n[Shot 2] At 00:00.029, a match-on-action cut on the downbeat moves to a medium shot from the front in @图9. The batons @图4 sweep down in a slow arc that continues across the cut as @图1 Liu Xiangru glides a side-step, the camera trucking left at slow speed; her movements begin to sharpen, a quicker isolation snapping through the shoulder, ending in a half-coiled pose.\n[Shot 3] At 00:03.312, a reaction cut on the downbeat tightens to a close-up of @图1 Liu Xiangru's face, her eyes now locking back onto the lens with growing intent as the camera pushes in with small amplitude at medium speed; her jaw sets and a faint exhale marks the rising pressure, ending coiled and focused.\n[Shot 4] At 00:07.063, a medium shot opens on @图1 Liu Xiangru in the corridor @图9, winding through the final build bars. On the downbeat her shoulder isolation sharpens as the camera pushes in with small amplitude at medium speed, the neon reflections trembling on the mirror floor, ending as her coil tightens.\n[Shot 5] At 00:08.938, an insert cut on the downbeat jumps to an extreme close-up of @图1 Liu Xiangru's hand and platform shoe, fingers curling then striking a half-fist on the beat, the camera tilting up along her arm with small amplitude at fast speed; two quick ticks land on the off-beats, ending on a clenched wrist.\n[Shot 6] At 00:10.345, a match cut on the vertical neon line of @图9 transitions to a high-occupancy full-body shot, @图1 Liu Xiangru's figure filling the frame as she drops into a deep preparatory crouch on the accent, the camera pedestaling down with medium amplitude; held low and still, the corridor light flaring behind her, ending at the bottom of the coil.\n[Shot 7] The head of the final beat opens with a flash cut in a bright cyan-white burst, moving toward the warehouse @图8 to a close-up of @图1 Liu Xiangru's face and shoulders in the dark; she holds the coiled stillness for two beats, the full-body hit of the final drop resolving in the following clip.\n\noverall_soundscape:\nAll audio is supplied externally by the user's audio workflow; the model must not generate any dialogue, sound effects, ambient noise, or music. Performance visuals only. @图1 Liu Xiangru keeps her lips closed throughout, not speaking, not singing.\nnon_diegetic_music: N/A\n\n===== prompt_12 =====\nsubject_definitions:\n@图1 identifies Liu Xiangru: same young female streamer, 168 cm, black high ponytail, white cropped zip-up top, pleated skirt, knee socks and black platform shoes.\n@图2 identifies Qing: 23-year-old dancer with waist-length silver-white hair and ice-blue eyes, black turtleneck top and flare trousers, glowing cyan armband, seen in profile or partial framing.\n@图3 identifies Fei: female dancer in black hooded techwear suit, black face mask, glowing magenta armband, black platform boots, seen in profile or partial framing.\n@图6 identifies the handheld smoke flare: cylindrical metal smoke stick, both flares ignited behind @图1 at the peak hit, dense colored smoke sweeping past.\n@图8 identifies the Neon Concrete Warehouse: open industrial volume, exposed concrete walls and columns, standing water, exposed trusses, hanging cyan and magenta neon tubes and smoke.\n\nsummary:\n[reference generation + audio reference] The final drop detonates on @图1 Liu Xiangru's full-body hit in the warehouse, @图2 Qing and @图3 Fei converging into the strongest formation of the film; the peak hit holds through the opening phrase of the final warehouse sequence, every strike landing on the downbeat. This clip is 12.000 seconds of screen time, locked to a 12-second clip at 127.96 BPM in 4/4.\n\nretention_analysis:\n@图1 (appears in [Shot 1] to [Shot 6]): fully_preserved - black ponytail and white outfit retained across the peak sequence.\n@图2 (appears in [Shot 2], [Shot 3], [Shot 4]): fully_preserved - silver-white hair and cyan armband retained.\n@图3 (appears in [Shot 2], [Shot 3], [Shot 4]): fully_preserved - black hood, face mask, magenta armband and platform boots retained.\n@图6 (appears in [Shot 3]): fully_preserved - metal cylinder body, both flares ignited, colored smoke sweeping past.\n@图8 (appears in [Shot 1] to [Shot 6]): fully_preserved - concrete columns, standing water, trusses, neon tubes and smoke retained.\n\ndetailed_description:\nThe hard neon and deep shadow of @图8, a white-hot energy burst at the final drop, smoke surging around the lit flares, aggressive dynamic photography, peak performance intensity.\n[Shot 1] Carrying the coiled stillness from the prior clip, @图1 Liu Xiangru holds two beats of stillness in the dark of @图8, then on the final drop's downbeat unleashes a full-body hit, the camera shaking strongly and pushing in fast; her eyes flare open and her head snaps up, ending on the struck, rigid pose.\n[Shot 2] At 00:02.096, a match-on-action cut on the downbeat pulls to a medium shot of the whole formation. The hit's momentum of @图1 Liu Xiangru continues as @图2 Qing and @图3 Fei converge from the shadows of @图8 and land on either side, all three bouncing low in a tight diamond, the camera arcing around with large amplitude at fast speed; a cannon ripple and a synchronized chest pop land on the accent, ending in parallel arm frames.\n[Shot 3] At 00:03.972, a reaction cut on the downbeat snaps to an extreme close-up of @图1 Liu Xiangru's face as both smoke flares @图6 ignite behind her, colored smoke sweeping past. Her glare locks onto the lens on the beat, the camera holding static for a half beat then a small fast push; the intensity stays at its peak, ending with a sharp, breath-held stare.\n[Shot 4] At 00:07.723, a medium close-up opens on @图1 Liu Xiangru mid-phrase in the warehouse @图8, landing a sharp arm strike on the downbeat as the camera trucks left with medium amplitude at fast speed, @图2 Qing and @图3 Fei flanking her; a quick chest pop and a shoulder isolation stack on the accent, ending on a bent-arm frame.\n[Shot 5] At 00:09.599, a match-on-action cut on the downbeat moves to an extreme close-up of @图1 Liu Xiangru's hand and forearm. The same strike continues across the cut, a forearm pop ticking twice on the off-beats as the camera pushes in with small amplitude at fast speed and shakes slightly; the wave climbs to her wrist, ending on a locked fist.\n[Shot 6] The head of the next beat opens on a high-occupancy full-body shot from a low angle, all three dancers @图1 @图2 @图3 filling the frame in a wide V; they hit in unison on the beat, the camera pedestaling up with medium amplitude, the quick turn and mirror diagonal resolving in the following clip.\n\noverall_soundscape:\nAll audio is supplied externally by the user's audio workflow; the model must not generate any dialogue, sound effects, ambient noise, or music. Performance visuals only. @图1 Liu Xiangru, @图2 Qing and @图3 Fei keep their lips closed throughout, not speaking, not singing.\nnon_diegetic_music: N/A\n\n===== prompt_13 =====\nsubject_definitions:\n@图1 identifies Liu Xiangru: same young female streamer, 168 cm, black high ponytail, white cropped zip-up top, pleated skirt, knee socks and black platform shoes.\n@图2 identifies Qing: 23-year-old dancer with waist-length silver-white hair and ice-blue eyes, black turtleneck top and flare trousers, glowing cyan armband, seen in profile or partial framing.\n@图3 identifies Fei: female dancer in black hooded techwear suit, black face mask, glowing magenta armband, black platform boots, seen in profile or partial framing.\n@图4 identifies the handheld neon batons: a pair of frosted-glass tubes about 60 cm long, one cyan and one magenta, metal end caps, lit in the re-eruption phrase.\n@图7 identifies the Black Box LED Stage: sealed pure-black space, cold white truss spotlights, full-wall LED pixel screen over a dark reflective floor, reached at the tail of this clip.\n@图8 identifies the Neon Concrete Warehouse: open industrial volume, exposed concrete walls and columns, standing water, exposed trusses, hanging cyan and magenta neon tubes and smoke.\n\nsummary:\n[reference generation + audio reference] At peak warehouse energy @图1 Liu Xiangru and @图2 Qing and @图3 Fei drive the final drop's hardest phrase, pull through one tight fill, then strike back into a final synchronized formation on the re-eruption; the tail of the clip wipes out toward the black LED stage for the closing bars. This clip is 12.000 seconds of screen time, locked to a 12-second clip at 127.96 BPM in 4/4.\n\nretention_analysis:\n@图1 (appears in [Shot 1] to [Shot 6]): fully_preserved - black ponytail and white outfit retained.\n@图2 (appears in [Shot 1], [Shot 3], [Shot 4]): fully_preserved - silver-white hair and cyan armband retained.\n@图3 (appears in [Shot 1], [Shot 3], [Shot 4]): fully_preserved - black hood, face mask, magenta armband and platform boots retained.\n@图4 (appears in [Shot 4]): fully_preserved - frosted tubes, cyan and magenta, metal end caps, lit.\n@图7 (appears in [Shot 6]): fully_preserved - black box volume and LED pixel wall retained at the location change.\n@图8 (appears in [Shot 1] to [Shot 5]): fully_preserved - concrete, standing water, trusses, neon tubes and smoke retained before the wipe.\n\ndetailed_description:\nHard cyan and magenta neon over the wet concrete of @图8, smoke surging with a brief thinning at the fill, maximum-contrast photography, relentless peak energy; the cold white key of @图7 entering at the tail.\n[Shot 1] Carrying the wide V hit from the prior clip, @图1 Liu Xiangru's quick turn lands on the accent while @图2 Qing and @图3 Fei mirror the opposite way in @图8, ending in a sharp diagonal.\n[Shot 2] At 00:01.819, a J-cut on the downbeat pulls to a close-up from the side as the phrase pulls into the fill. @图1 Liu Xiangru's movements slow into a controlled wave, the camera arcing around with small amplitude at slow speed; one breath-pulse rises and falls in the thinning smoke of @图8, ending coiled and still.\n[Shot 3] At 00:03.694, a cross-cutting jump on the downbeat of the re-eruption switches to a medium shot of the trio in @图8. @图2 Qing and @图3 Fei raise lit batons @图4 and strike them upward as @图1 Liu Xiangru fires a full-body hit on the beat, the camera shaking and arcing around with medium amplitude at fast speed; a cannon ripple passes through, ending in parallel arm frames.\n[Shot 4] At 00:07.446, a reaction cut on the downbeat returns to a close-up of @图1 Liu Xiangru's face in @图8, narrowed eyes holding the lens as her jaw sets, the camera holding static for a half beat then a small push; the energy remains fully charged, ending as her posture tightens for the closing bars.\n[Shot 5] At 00:11.666, a medium shot opens on @图1 Liu Xiangru and @图2 Qing and @图3 Fei in a tight formation under the spotlights as the scene hands over toward the Black Box LED Stage @图7, the last hard hits landing on the downbeat; the camera pushes in with medium amplitude at fast speed, all three chest-pop in unison on the accent, ending on a locked arm frame that resolves in the following clip.\n[Shot 6] The head of the side-angle beat holds the arm frame across the handover, the camera beginning to truck right with small amplitude at medium speed; the two quick shoulder pops and bent-wrist lock resolve in the final clip.\n\noverall_soundscape:\nAll audio is supplied externally by the user's audio workflow; the model must not generate any dialogue, sound effects, ambient noise, or music. Performance visuals only. @图1 Liu Xiangru, @图2 Qing and @图3 Fei keep their lips closed throughout, not speaking, not singing.\nnon_diegetic_music: N/A\n\n===== prompt_14 =====\nsubject_definitions:\n@图1 identifies Liu Xiangru: same young female streamer, 168 cm, black high ponytail, white cropped zip-up top, pleated skirt, knee socks and black platform shoes.\n@图2 identifies Qing: 23-year-old dancer with waist-length silver-white hair and ice-blue eyes, black turtleneck top and flare trousers, glowing cyan armband, seen in profile or partial framing, then swallowed by the dark.\n@图3 identifies Fei: female dancer in black hooded techwear suit, black face mask, glowing magenta armband, black platform boots, seen in profile or partial framing, then swallowed by the dark.\n@图7 identifies the Black Box LED Stage: a sealed pure-black space, cold white spotlights on a top truss, a full-wall LED pixel screen, dark high-reflectance floor with thin haze, no natural light, dimming row by row to black.\n\nsummary:\n[reference generation + audio reference] On the black LED stage the final bars drive one last tight formation, then as the music collapses, the lights and the LED wall fade down around @图1 Liu Xiangru, ending on a held close pose before the black fade-out. This clip is 10.949 seconds of screen time, locked to the final tail clip at 127.96 BPM in 4/4.\n\nretention_analysis:\n@图1 (appears in [Shot 1] to [Shot 5]): fully_preserved - black ponytail and white outfit retained through the fade.\n@图2 (appears in [Shot 1], [Shot 2], [Shot 4]): fully_preserved - silver-white hair and cyan armband retained, then swallowed by the dark.\n@图3 (appears in [Shot 1], [Shot 2], [Shot 4]): fully_preserved - black hood, face mask, magenta armband and platform boots retained, then swallowed by the dark.\n@图7 (appears in [Shot 1] to [Shot 5]): fully_preserved - black box volume, truss spotlights, LED pixel wall, dimming row by row to black.\n\ndetailed_description:\nCold white spotlights and cyan-magenta LED accents of @图7 in dark haze, hard light softening and dimming as the energy collapses, dramatic photography, final force giving way to a controlled fade.\n[Shot 1] Carrying the locked arm frame from the prior clip, a match-on-action cut on the downbeat moves to a close-up from a side angle in @图7. The arm frame continues across the cut as the camera trucks right with small amplitude at medium speed; two quick shoulder pops tick on the off-beats, the black ponytail of @图1 Liu Xiangru swinging, ending on a bent-wrist lock.\n[Shot 2] At 00:01.541, a flash cut on the downbeat snaps to a high-occupancy full-body shot from a low angle, the trio @图1 @图2 @图3 filling the frame in a wide stance. They fire one final synchronized hit on the beat, the camera pedestals up with medium amplitude and shakes slightly, ending at the top of the struck pose.\n[Shot 3] At 00:03.886, a reaction cut on the downbeat moves to an extreme close-up of @图1 Liu Xiangru's face. Her hard glare holds the lens for a beat, then the focus softens as the music begins to collapse, the camera pushing in with small amplitude at slow speed; one slow exhale and a faint release of the jaw, ending as her lashes lower.\n[Shot 4] At 00:05.761, a match cut on the dimming spotlight pool of @图7 transitions to a medium shot. @图2 Qing and @图3 Fei step back and dissolve into the dark on the falling phrase while @图1 Liu Xiangru holds a final slow arm curve, the camera arcing around with small amplitude at slow speed; the LED pixel wall of @图7 dims row by row, ending on her alone in a narrow light pool.\n[Shot 5] At 00:09.981, a slow fade-out on the final downbeat holds a close-up of @图1 Liu Xiangru's face, her last pose still energized rather than collapsing; the spotlight and the LED wall of @图7 fade to black around her, the camera static as the frame darkens, ending fully black on the final beat.\n\noverall_soundscape:\nAll audio is supplied externally by the user's audio workflow; the model must not generate any dialogue, sound effects, ambient noise, or music. Performance visuals only. @图1 Liu Xiangru, @图2 Qing and @图3 Fei keep their lips closed throughout, not speaking, not singing.\nnon_diegetic_music: N/A\n\n===== 分镜列表结束 =====\n\n"
+   ],
+   "widgets_values_named": {
+    "编辑文本": "## 全局资产档案\n[音乐卡点基准]：127.96 BPM 实测 166.949 秒；拍长 0.4689 秒，小节 1.8756 秒；全曲 89 个下行首拍（首个 0.460 秒，末个 165.530 秒）。本版按电影工厂 CLIP 切分原则重切：每 CLIP 固定 12.000 秒硬窗，末镜按实际尾长 10.949 秒，共 14 段，脚本时长全部 ≤12.000 秒；镜内切点沿用原整拍绝对时刻（误差 0.0 毫秒），段内时间 = 绝对时刻 − 段首。人声活动检测 segment_count = 0，全曲无人声，14 段全程不开口、不说话、不唱歌。本版为 H3 官方六段可解析版本：分段标记为 ===== prompt_NN =====，每段六章节齐全，段内不出现 [Recommended duration]（该行只接受整数，会破坏毫秒级卡点），时长改为写进 summary 的 \"N.NNN seconds\" 句，由时长解析节点与 Librosa 卡点节点共同读取。\n\n[H3 帧对齐说明]：MiniMax H3 的画面帧数被强制对齐到 5+17k（24fps，步长 17 帧 = 0.708 秒），所以每段实际渲染帧数会大于脚本时长，多出的尾部需在剪辑线上按《卡点总表》裁掉。12.000 秒段对齐到 294 帧（12.250 秒，裁 0.250 秒）；末镜 10.949 秒对齐到 277 帧（11.542 秒，裁 0.593 秒）。各段实际帧数见下表。\n\n[角色档案]：\n柳香如@图1；女性年轻主播，净身高168厘米，身形纤细、腿长比例明显，黑色高马尾（发根碎发、马尾垂至肩胛），银色心形耳饰，自然淡妆，肤色细腻；白色无袖短款拉链上衣（肩侧黑红条纹、立领拉链、无外套），白色长袖套，白色百褶短裙配黑色腰带，白色及膝袜，黑色厚底鞋。\n伴舞·青@图2；23岁女性，净身高170厘米，银白色长直发垂至腰际、齐眉齐刘海，冰蓝色眼睛，黑色高领长袖修身上衣、黑色高腰微喇长裤、黑色厚底乐福鞋，左臂戴霓虹青色发光臂环（亮度稳定，扫亮前臂，并在湿地面与烟雾中形成一条青色反光带，作为画面第二光源与节拍参照），全程以侧脸、背影、肩线与手臂局部入镜为主，正脸仅在与柳香如@图1同框时以侧前45°以内短暂出现，规避正脸崩坏。\n伴舞·绯@图3；女性，黑色兜帽机能套装、黑色面罩遮住下半脸只露眼部，左臂戴霓虹品红色发光臂环，黑色厚底靴，全程以侧脸、背影或局部入镜，规避正脸崩坏（无参考图，由文字生成）。\n\n[道具档案]：\n手持霓虹灯管@图4；磨砂玻璃灯管长约60厘米，两根分别为霓虹青色与品红色，冷硬金属端盖，点亮时在烟雾与湿地面投下彩色反光，初始熄灭（无参考图，由文字生成）。\n金属折叠椅@图5；哑光黑色钢管折叠椅，约85厘米高，表面带细微划痕与冷光反射，初始收拢立在混凝土柱旁（无参考图，由文字生成）。\n手持烟雾棒@图6；圆柱形金属烟雾棒，点燃后喷出浓密的青色或品红色烟雾，初始未点燃、插在腰侧（无参考图，由文字生成）。\n\n[场景档案]：\n黑盒LED舞台@图7；纯黑封闭空间，顶部桁架装冷白聚光射灯，背景整面LED像素屏，地面深色高反光，薄雾浮动，无自然光（无参考图，由文字生成）。\n霓虹混凝土仓库@图8；开阔工业仓库，裸露混凝土墙与方柱，地面积水反光，顶部裸露管线与桁架，垂挂青色与品红霓虹灯管，烟雾弥漫（无参考图，由文字生成）。\n霓虹灯管走廊@图9；狭长室内走廊，两侧墙面垂直排列霓虹灯管，地面高反光镜面湿地，尽头隐没在彩色雾中（无参考图，由文字生成）。\n雨夜天台@图10；夜间高层建筑天台，湿滑地面布满水洼，围栏缠绕铁链，远处城市霓虹虚化，冷白月光与彩色远光交织，细雨斜落（无参考图，由文字生成）。\n\n[卡点总表]（脚本时长 / H3 实际帧，12.000 秒硬窗；镜内切点为绝对/段内）：\n段 | 绝对起止(s) | 脚本时长(s) | H3帧 | H3实际时长(s) | 尾部需裁(s) | 镜内切点（绝对/段内）\nC01 | 0.000 - 12.000 | 12.000 | 294 | 12.250 | 0.250 | 1.867/1.867；3.742/3.742；7.494/7.494；8.900/8.900\nC02 | 12.000 - 24.000 | 12.000 | 294 | 12.250 | 0.250 | 12.651/0.651；16.872/4.872；18.747/6.747；20.623/8.623\nC03 | 24.000 - 36.000 | 12.000 | 294 | 12.250 | 0.250 | 24.843/0.843；26.718/2.718；30.470/6.470；32.345/8.345；35.627/11.627\nC04 | 36.000 - 48.000 | 12.000 | 294 | 12.250 | 0.250 | 37.503/1.503；41.254/5.254；42.661/6.661；46.412/10.412\nC05 | 48.000 - 60.000 | 12.000 | 294 | 12.250 | 0.250 | 48.288/0.288；51.570/3.570；53.446/5.446；57.197/9.197；59.072/11.072\nC06 | 60.000 - 72.000 | 12.000 | 294 | 12.250 | 0.250 | 63.292/3.292；65.168/5.168；67.044/7.044；71.264/11.264\nC07 | 72.000 - 84.000 | 12.000 | 294 | 12.250 | 0.250 | 74.546/2.546；75.953/3.953；79.704/7.704；81.579/9.579\nC08 | 84.000 - 96.000 | 12.000 | 294 | 12.250 | 0.250 | 84.862/0.862；86.737/2.737；90.020/6.020；91.895/7.895；95.647/11.647\nC09 | 96.000 - 108.000 | 12.000 | 294 | 12.250 | 0.250 | 97.522/1.522；101.273/5.273；103.149/7.149；107.369/11.369\nC10 | 108.000 - 120.000 | 12.000 | 294 | 12.250 | 0.250 | 109.245/1.245；112.996/4.996；114.871/6.871；118.623/10.623\nC11 | 120.000 - 132.000 | 12.000 | 294 | 12.250 | 0.250 | 120.029/0.029；123.312/3.312；127.063/7.063；128.938/8.938；130.345/10.345\nC12 | 132.000 - 144.000 | 12.000 | 294 | 12.250 | 0.250 | 134.096/2.096；135.972/3.972；139.723/7.723；141.599/9.599\nC13 | 144.000 - 156.000 | 12.000 | 294 | 12.250 | 0.250 | 145.819/1.819；147.694/3.694；151.446/7.446；155.666/11.666\nC14 | 156.000 - 166.949 | 10.949 | 277 | 11.542 | 0.593 | 157.541/1.541；159.886/3.886；161.761/5.761；165.981/9.981\n\n[渲染顺序]：节点 481 的 seed 即 clip_index，从 1 起逐段 +1，跑到 14 为止；每段音频切片由 495 的 start_time_sec 累加得到，与上表绝对起点一一对应。\n\n[资产引用索引]（全片统一编号，分镜正文内一律使用此编号，不得改名）：\n@图1 柳香如（主播/主舞）｜@图2 伴舞·青｜@图3 伴舞·绯｜@图4 手持霓虹灯管｜@图5 金属折叠椅｜@图6 手持烟雾棒｜@图7 黑盒LED舞台｜@图8 霓虹混凝土仓库｜@图9 霓虹灯管走廊｜@图10 雨夜天台\n\n[分段资产引用总表]（与渲染顺序一一对应，按段喂图）：\nC01 → @图1、@图4、@图7\nC02 → @图1、@图2、@图3、@图7、@图8\nC03 → @图1、@图2、@图3、@图5、@图6、@图8\nC04 → @图1、@图2、@图3、@图4、@图5、@图7、@图8、@图9\nC05 → @图1、@图4、@图6、@图9、@图10\nC06 → @图1、@图6、@图8、@图10\nC07 → @图1、@图2、@图3、@图4、@图8、@图10\nC08 → @图1、@图2、@图3、@图5、@图8\nC09 → @图1、@图2、@图3、@图6、@图7\nC10 → @图1、@图2、@图3、@图4、@图6、@图7、@图9\nC11 → @图1、@图4、@图8、@图9\nC12 → @图1、@图2、@图3、@图6、@图8\nC13 → @图1、@图2、@图3、@图4、@图7、@图8\nC14 → @图1、@图2、@图3、@图7\n\n[人声分布总表]：全曲检测无人声片段（segment_count = 0），14 个 CLIP 全程【不唱】，不开口、不说话、不唱歌，嘴唇闭合。\nCLIP | 时间码 | 人声情况 | 开口判定\nC01 | 0:00.0-0:12.0 | 无人声 | 全程不开口\nC02 | 0:12.0-0:24.0 | 无人声 | 全程不开口\nC03 | 0:24.0-0:36.0 | 无人声 | 全程不开口\nC04 | 0:36.0-0:48.0 | 无人声 | 全程不开口\nC05 | 0:48.0-1:00.0 | 无人声 | 全程不开口\nC06 | 1:00.0-1:12.0 | 无人声 | 全程不开口\nC07 | 1:12.0-1:24.0 | 无人声 | 全程不开口\nC08 | 1:24.0-1:36.0 | 无人声 | 全程不开口\nC09 | 1:36.0-1:48.0 | 无人声 | 全程不开口\nC10 | 1:48.0-2:00.0 | 无人声 | 全程不开口\nC11 | 2:00.0-2:12.0 | 无人声 | 全程不开口\nC12 | 2:12.0-2:24.0 | 无人声 | 全程不开口\nC13 | 2:24.0-2:36.0 | 无人声 | 全程不开口\nC14 | 2:36.0-2:46.9 | 无人声 | 全程不开口\n\n===== 分镜列表开始 =====\n\n===== prompt_01 =====\nsubject_definitions:\n@图1 identifies Liu Xiangru (柳香如): a young female streamer, 168 cm, slim build with long legs, black hair in a high ponytail reaching her shoulder blades, silver heart-shaped earrings, light natural makeup with soft luminous skin, a white sleeveless cropped zip-up top with black-and-red shoulder stripes and a stand collar (no jacket), white long sleevelets, a white pleated mini skirt with a black belt, white knee-high socks and black chunky platform shoes.\n@图4 identifies the handheld neon batons (手持霓虹灯管): a pair of frosted-glass tubes about 60 cm long, one neon cyan and one magenta, with cold hard metal end caps, unlit at the start of the film, laying colored reflections across the smoke and the reflective floor once lit.\n@图7 identifies the Black Box LED Stage (黑盒LED舞台): a sealed pure-black space, cold white spotlights rigged on a top truss, a full-wall LED pixel screen as the background, dark high-reflectance floor with thin drifting haze, no natural light at all.\n\nsummary:\n[reference generation + audio reference] In the silent dark intro, spotlights and the LED pixel wall of @图7 ignite one by one on the bar lines while @图1 Liu Xiangru is revealed in stillness, then begins a low, controlled popping groove as the energy builds toward the first drop. This clip is 12.000 seconds of screen time, locked to a 12-second clip at 127.96 BPM in 4/4.\n\nretention_analysis:\n@图1 (appears in [Shot 1] to [Shot 5]): fully_preserved - black ponytail, white cropped zip-up top, white pleated skirt with black belt, white knee socks and black platform shoes retained exactly; only her body, hands and gaze move.\n@图4 (appears in [Shot 4] to [Shot 5]): fully_preserved - frosted glass tubes, cyan and magenta, metal end caps, still unlit.\n@图7 (appears in [Shot 1] to [Shot 5]): fully_preserved - black box volume, top truss spotlights, full-wall LED pixel screen, reflective floor and haze retained.\n\ndetailed_description:\nInk-black cinematic palette of @图7 with cold white hard light, deep shadows, floating dust and thin haze, high-contrast photography, restrained and anticipatory performance energy.\n[Shot 1] A close-up opens on pure darkness inside the Black Box LED Stage @图7; on the first detected downbeat a single cold spotlight ramps up and rakes across @图1 Liu Xiangru's dark brown eye and the edge of her black bangs, the camera pushing in with small amplitude at slow speed as her eyelid stays lowered, her first micro-bounce of the shoulders landing on the beat, ending as the light reaches her cheekbone.\n[Shot 2] At 00:01.867, the shot hard-cuts (straight cut) on the downbeat to a medium shot from a low angle. @图1 Liu Xiangru stands centered in a wide stance, arms relaxed at her sides; on each beat her knees bounce with a tight hip-hop groove while the LED pixel wall of @图7 ignites row by row in time, the camera pedestals up with medium amplitude following her rising chest, a sharp chest pop landing on the accent, ending as her chin lifts.\n[Shot 3] At 00:03.742, an insert cut on the downbeat jumps to an extreme close-up of @图1 Liu Xiangru's right hand and the black platform shoe beneath it, fingers twitching into a half-curl on the beat as the camera tilts up along her arm with small amplitude; a fingertip wave travels from wrist to knuckles following the rising melodic phrase, her thumbnail grazing the reflective floor of @图7, ending on a closed fist.\n[Shot 4] At 00:07.494, a match cut on the circular shape transitions to a medium close-up of @图1 Liu Xiangru's upper body. The remaining momentum of the fist rolls her shoulder backward, carrying a smooth arm wave from fingertip to shoulder as the melodic phrase rises; the unlit neon batons @图4 lift into frame at her side, the camera arcing around her with medium amplitude at slow speed, her gaze still low, ending as the wave reaches her neck.\n[Shot 5] At 00:08.900, a flash cut on the accent snaps to a high-occupancy full-body shot from a low angle, her figure filling most of the vertical frame. On the downbeat @图1 Liu Xiangru drops into a deep knee bend while both arms fold into sharp right-angle tutting frames, the neon batons @图4 held low and still dark in her fist, the camera pedestals down with her then holds static at the bottom; she dime-stops on the beat and begins a slow rise, the LED wall of @图7 flaring behind her, ending halfway up the rise with a held geometric pose.\n\noverall_soundscape:\nAll audio is supplied externally by the user's audio workflow; the model must not generate any dialogue, sound effects, ambient noise, or music. Performance visuals only. @图1 Liu Xiangru keeps her lips closed throughout, not speaking, not singing.\nnon_diegetic_music: N/A\n\n===== prompt_02 =====\nsubject_definitions:\n@图1 identifies Liu Xiangru: same young female streamer, 168 cm, black high ponytail, white cropped zip-up top with black-and-red shoulder stripes, white pleated mini skirt with black belt, white knee socks and black platform shoes.\n@图2 identifies Qing: a 23-year-old female dancer, 170 cm, slim upright build, waist-length straight silver-white hair with blunt bangs, ice-blue eyes, black turtleneck long-sleeve fitted top, black high-waisted flare trousers, black chunky loafers and a glowing cyan armband on her left arm whose steady light rims her forearm and lays a cyan reflection band across the wet floor and drifting smoke, framed mainly in profile, back view or partial shots, her face shown only briefly within 45 degrees when she shares the frame.\n@图3 identifies Fei: a female dancer in a black hooded techwear suit, a black face mask covering the lower half of her face so only her eyes are visible, a glowing magenta armband on her left arm, black platform boots, framed in profile, back view or partial shots, her full face never shown.\n@图7 identifies the Black Box LED Stage: a sealed pure-black space, cold white truss spotlights, a full-wall LED pixel screen over a dark reflective floor with thin haze.\n@图8 identifies the Neon Concrete Warehouse (霓虹混凝土仓库): an open industrial warehouse, exposed concrete walls and square columns, standing water on the floor throwing long reflections, bare pipes and trusses overhead, hanging cyan and magenta neon tubes, thick drifting smoke.\n\nsummary:\n[reference generation + audio reference] The intro charge resolves in the black LED stage, then on the first heavy drop @图1 Liu Xiangru erupts into a high-energy urban popping routine in the neon warehouse, as @图2 Qing and @图3 Fei enter in formation with cannon ripples and synchronized hits, every strike and cut landing on the downbeat. This clip is 12.000 seconds of screen time, locked to a 12-second clip at 127.96 BPM in 4/4.\n\nretention_analysis:\n@图1 (appears in [Shot 1] to [Shot 6]): fully_preserved - black ponytail and white zip-up top with pleated skirt retained; hair swings with the motion but identity stays fixed.\n@图2 (appears in [Shot 3], [Shot 5]): fully_preserved - silver-white hair and cyan armband retained; framed in profile or partial view.\n@图3 (appears in [Shot 3], [Shot 5]): fully_preserved - black hood, black face mask, magenta armband and black platform boots retained; face never shown beyond the eyes.\n@图7 (appears in [Shot 1] to [Shot 2]): fully_preserved - black box volume and LED pixel wall retained at the opening.\n@图8 (appears in [Shot 3] to [Shot 6]): fully_preserved - concrete walls and columns, standing water, exposed trusses, hanging neon tubes and smoke retained.\n\ndetailed_description:\nCold black-box key of @图7 giving way to hard high-contrast lighting inside @图8 with cyan and magenta neon spilling across wet concrete, thick colored haze, aggressive dynamic photography, maximum-impact sharp performance energy.\n[Shot 1] Carrying over the held geometric pose from the prior clip, @图1 Liu Xiangru finishes the slow rise halfway up inside @图7, the unlit neon batons still folded at her sides, the LED pixel wall flaring behind her; she holds the coiled stance for a beat, shoulders packed tight, ending as her weight settles into the next bounce.\n[Shot 2] At 00:00.651, a reaction cut on the downbeat returns to a close-up of @图1 Liu Xiangru's face against the LED pixel wall of @图7. Her lashes, lowered through the intro, lift on the beat as her dark brown eyes snap into focus and lock onto the lens, one brow arching faintly; the camera pushes in with small amplitude at slow speed, her jaw setting with a faint exhale through the nose as the energy gathers, ending on a held, charged stare a beat before the drop.\n[Shot 3] At 00:04.872, a high-occupancy full-body shot opens on @图1 Liu Xiangru in the Neon Concrete Warehouse @图8, body filling the frame, feet planted wide between two concrete pillars. On the global downbeat where the beat drops, she unleashes a full-body hit, every muscle snapping tight for a frame as the camera pushes in fast with medium amplitude and shakes slightly; @图2 Qing and @图3 Fei stand half a step behind her in a V formation, and on the next beat all three bounce low together, Liu Xiangru's head snapping up to glare into the lens, ending in a locked wide stance.\n[Shot 4] At 00:06.747, a match-on-action cut on the downbeat moves to a close-up from a side angle. The same downward arm strike continues across the cut without stuttering; @图1 Liu Xiangru's forearm cuts through the neon haze of @图8 as the camera trucks right with medium amplitude at fast speed, a forearm pop ticking twice on the off-beats while her shoulder isolates forward on the accent, the black ponytail whipping across her cheek, ending on a bent-wrist lock.\n[Shot 5] At 00:08.623, a cross-cutting jump on the downbeat switches to a medium shot facing the trio. @图2 Qing and @图3 Fei ripple a cannon from left to right, each dancer popping the same arm frame one beat apart while @图1 Liu Xiangru holds the center groove; the camera pedestals up with medium amplitude as the wave passes, then on the accent Liu Xiangru fires a sharp chest pop that all three answer in unison, ending with three parallel right-angle arm frames.\n[Shot 6] The tail of the segment holds an extreme close-up of @图1 Liu Xiangru's face and shoulder in the neon haze of @图8. On the beat her jaw tightens and her eyes narrow to a cold focus, a single shoulder pop jolting the frame as the camera shakes slightly and pushes in small at fast speed; her lips stay sealed, breath controlled, two more quick hits ticking from chest to shoulder, ending on a rigid neck-tension hold that carries into the next clip.\n\noverall_soundscape:\nAll audio is supplied externally by the user's audio workflow; the model must not generate any dialogue, sound effects, ambient noise, or music. Performance visuals only. @图1 Liu Xiangru, @图2 Qing and @图3 Fei keep their lips closed throughout, not speaking, not singing.\nnon_diegetic_music: N/A\n\n===== prompt_03 =====\nsubject_definitions:\n@图1 identifies Liu Xiangru: same young female streamer, 168 cm, black high ponytail, white cropped zip-up top, white pleated mini skirt, white knee socks and black platform shoes.\n@图2 identifies Qing: 23-year-old dancer with waist-length silver-white hair and ice-blue eyes, black turtleneck top and flare trousers, a glowing cyan armband that rims her forearm and lays a cyan reflection band on the wet floor, seen in profile or partial framing, her face shown only briefly within 45 degrees.\n@图3 identifies Fei: female dancer in a black hooded techwear suit with a black face mask covering the lower half of her face, a glowing magenta armband on her left arm, black platform boots, seen only in profile, back view or partial framing.\n@图5 identifies the metal folding chair: a matte black steel-tube folding chair about 85 cm tall with fine surface scratches and cold specular highlights, folded and leaning against a concrete column before it is used.\n@图6 identifies the handheld smoke flare: a cylindrical metal smoke stick that blasts dense cyan or magenta smoke once ignited, carried unlit and slung at the hip before that.\n@图8 identifies the Neon Concrete Warehouse: open industrial volume with exposed concrete walls and columns, standing water on the floor, bare trusses overhead, hanging cyan and magenta neon tubes and thick smoke.\n\nsummary:\n[reference generation + audio reference] Through the one-bar fill and the second heavy drop, @图1 Liu Xiangru drives a hard popping phrase using the metal chair @图5 and tight formation work with @图2 Qing and @图3 Fei, a lit magenta flare @图6 blooming across the wet floor in the middle phrase. This clip is 12.000 seconds of screen time, locked to a 12-second clip at 127.96 BPM in 4/4.\n\nretention_analysis:\n@图1 (appears in [Shot 1] to [Shot 7]): fully_preserved - black ponytail and white zip-up top retained; only posture and facing change.\n@图2 (appears in [Shot 4], [Shot 5], [Shot 6]): fully_preserved - silver-white hair and cyan armband retained.\n@图3 (appears in [Shot 2], [Shot 3], [Shot 4], [Shot 6]): fully_preserved - black hood, face mask and magenta armband retained.\n@图5 (appears in [Shot 4] to [Shot 6]): fully_preserved - matte black steel tube frame, 85 cm height, fine scratches and cold highlights retained through open, plant and close.\n@图6 (appears in [Shot 2]): fully_preserved - cylindrical metal body, ignited magenta output.\n@图8 (appears in [Shot 1] to [Shot 7]): fully_preserved - concrete columns, standing water, neon tubes and smoke retained.\n\ndetailed_description:\nCyan and magenta neon hard light over the wet concrete of @图8, thick colored haze around the lit flare, a brief thinning of the smoke during the fill then a renewed flare on the drop, crisp dynamic photography, sharp and propulsive energy.\n[Shot 1] The rigid neck-tension hold from the prior clip resolves as two more quick hits tick from @图1 Liu Xiangru's chest to her shoulder in the warehouse @图8, her narrowed eyes holding the lens through the neon haze, ending as the phrase pulls back into the fill.\n[Shot 2] At 00:00.843, a match cut on the vertical neon line of @图8 transitions to a medium shot from behind a low angle. @图3 Fei raises a lit magenta smoke flare @图6 on the downbeat, colored smoke blooming across the wet floor as @图1 Liu Xiangru glides in a smooth side-slide, the camera trucks left to match her lateral sweep and keep her centered; she spins into a quick turn that lands on the accent, @图2 Qing and @图3 Fei mirroring her, ending in a staggered three-level pose.\n[Shot 3] At 00:02.718, a reaction cut on the downbeat returns to a close-up of @图1 Liu Xiangru's face through drifting magenta smoke from the flare @图6. Her eyes hold the lens as the corner of her mouth gives one faint, sharp lift on the beat, then she bites the tension away with a slight exhale; the camera holds a breathing handheld rhythm, the next hit already coiling in her shoulders, ending as her posture tightens forward.\n[Shot 4] At 00:06.470, a medium shot opens on @图1 Liu Xiangru mid-phrase in the warehouse @图8, her last hit still coiled. During the short fill she slows into a controlled body roll, the energy pulling back as the camera pushes in with small amplitude at slow speed, her hand sweeping down toward the folded metal chair @图5 while @图2 Qing and @图3 Fei hold their coiled half-step behind her in the smoke; on the final pickup beat her shoulders tense and her eyes lift, ending coiled low.\n[Shot 5] At 00:08.345, a flash cut on the downbeat of the second drop snaps to a close-up from a low angle. On the beat @图1 Liu Xiangru snaps the folding chair @图5 open with a sharp strike, the camera shaking slightly and pushing in fast as her free hand hits a pop above the chair back; @图2 Qing and @图3 Fei hit behind her, two quick ticks landing on the off-beats, ending on a rigid arm frame over the chair @图5.\n[Shot 6] At 00:11.627, a match-on-action cut on the downbeat moves to a high-occupancy full-body shot from the opposite side. The same arm frame continues across the cut as @图1 Liu Xiangru plants the chair @图5 and circles one step around it, the camera arcing around her with large amplitude at medium speed; on the accent she drops to a half-crouch behind the chair back, forearms resting on it, then dime-stops, the neon of @图8 reflecting in the puddle, ending in the low pose that carries into the next clip.\n[Shot 7] The head of the next beat opens on an extreme close-up of @图1 Liu Xiangru's eyes over the metal edge of the chair @图5, her gaze already flicking upward on the beat, the camera beginning to tilt up following it; the full eye-and-wave beat resolves in the following clip.\n\noverall_soundscape:\nAll audio is supplied externally by the user's audio workflow; the model must not generate any dialogue, sound effects, ambient noise, or music. Performance visuals only. @图1 Liu Xiangru, @图2 Qing and @图3 Fei keep their lips closed throughout, not speaking, not singing.\nnon_diegetic_music: N/A\n\n===== prompt_04 =====\nsubject_definitions:\n@图1 identifies Liu Xiangru: same young female streamer, 168 cm, black high ponytail, white cropped zip-up top, pleated skirt, knee socks and platform shoes.\n@图2 identifies Qing: 23-year-old dancer with waist-length silver-white hair and ice-blue eyes, black turtleneck top and flare trousers, glowing cyan armband, seen in profile or partial framing.\n@图3 identifies Fei: female dancer in black hooded techwear suit, black face mask, glowing magenta armband, black platform boots, seen in profile or partial framing.\n@图4 identifies the handheld neon batons: a pair of frosted-glass tubes about 60 cm long, one neon cyan and one magenta, with cold hard metal end caps, fully lit through the corridor section and drawing parallel vertical reflections in the floor.\n@图5 identifies the metal folding chair: matte black steel-tube frame, 85 cm tall, fine scratches and cold highlights, swung closed in this section.\n@图7 identifies the Black Box LED Stage: sealed pure-black space, cold white truss spotlights, full-wall LED pixel screen over a dark reflective floor.\n@图8 identifies the Neon Concrete Warehouse: open industrial volume, exposed concrete walls and columns, standing water, bare trusses, hanging cyan and magenta neon tubes and smoke.\n@图9 identifies the Neon Tube Corridor (霓虹灯管走廊): a narrow indoor corridor with vertical neon tubes lining both walls, a mirror-wet high-reflectance floor, the far end swallowed in colored fog.\n\nsummary:\n[reference generation + audio reference] The warehouse phrase closes with the chair swung shut and a hard wipe out into the black LED stage; as the beat breaks down, @图1 Liu Xiangru moves alone into the neon corridor, the hard hits giving way to slow melodic waves, glides and sustained poses with slow-motion texture and intimate close details. This clip is 12.000 seconds of screen time, locked to a 12-second clip at 127.96 BPM in 4/4.\n\nretention_analysis:\n@图1 (appears in [Shot 1] to [Shot 6]): fully_preserved - black ponytail and white outfit retained; movement becomes slower and more fluid after the location change.\n@图2 (appears in [Shot 2]): fully_preserved - silver-white hair and cyan armband retained.\n@图3 (appears in [Shot 2]): fully_preserved - black hood, face mask and magenta armband retained.\n@图4 (appears in [Shot 6]): fully_preserved - frosted tubes, cyan and magenta, metal end caps, both lit.\n@图5 (appears in [Shot 1] to [Shot 2]): fully_preserved - matte black frame, closed and carried out of frame.\n@图7 (appears in [Shot 3]): fully_preserved - black box volume and LED pixel wall retained at the location change.\n@图8 (appears in [Shot 1] to [Shot 2]): fully_preserved - concrete columns, standing water, neon tubes and smoke retained before the wipe.\n@图9 (appears in [Shot 4] to [Shot 6]): fully_preserved - vertical wall tubes, mirror floor and colored fog retained.\n\ndetailed_description:\nCyan and magenta neon hard light over the wet concrete of @图8, a hard wipe into the colder black-and-white key of @图7, then saturated neon streaks over the dark mirror floor of @图9 with soft haze diffusing the light; slower cinematic photography with gentle contrast, fluid and suspended performance energy.\n[Shot 1] Carrying the low half-crouch behind the chair from the prior clip, an extreme close-up holds on @图1 Liu Xiangru's eyes over the metal edge of @图5. Her gaze flicks upward on the beat and the camera tilts up following it with small amplitude; a slow wave rolls across her visible shoulder as the melodic phrase rises, her brow softening for one suspended beat before the focus hardens, ending on a locked stare.\n[Shot 2] At 00:01.503, a match cut on the rectangular frame of the chair @图5 transitions to a medium shot. @图1 Liu Xiangru rises using the chair's remaining momentum, swinging it closed on the accent as @图2 Qing and @图3 Fei close in from both sides; the camera pedestals up with medium amplitude and trucks left slightly, all three landing a synchronized shoulder pop on the downbeat then sliding into a diagonal line, ending in sharp profile poses.\n[Shot 3] At 00:05.254, a wipe on the downbeat (a hard vertical sweep like a fast editing wipe) transitions to a close-up of @图1 Liu Xiangru now inside the Black Box LED Stage @图7, the LED pixel wall glowing behind her. Her head turns into the new space on the beat, the camera holding static for a half beat then breathing handheld; one faint exhale and a focused, unsmiling look mark the section's close, ending as she begins to settle into a lower groove.\n[Shot 4] At 00:06.661, a high-occupancy full-body shot opens on @图1 Liu Xiangru at the near end of the Neon Tube Corridor @图9, the last hard hit of the prior section landing on the downbeat; she holds a tight pose for a beat as the camera pedestals down with small amplitude, then on the next beat the tension releases and she begins a slow body roll, the camera pushing in at slow speed, ending as her shoulders relax.\n[Shot 5] At 00:10.412, an L-cut on the downbeat (the prior drive lingering under the new picture) moves to an extreme close-up of @图1 Liu Xiangru's hand grazing the mirror floor of @图9. Her fingertips trace the reflected neon as the camera tilts along the hand with small amplitude at slow speed; a slow arm wave follows the rising melodic phrase, rings of colored light sliding across her knuckles, ending as her hand lifts away.\n[Shot 6] The tail of the segment holds a medium close-up of @图1 Liu Xiangru's upper body against the vertical light lines of @图9. Both lit neon batons @图4 rise slowly in her hands, drawing parallel vertical lines as the camera trucks right with small amplitude at slow speed; her chest lifts with a breath pulse on the sustained phrase, the black ponytail falling forward, ending with the batons @图4 held high, which carries into the next clip.\n\noverall_soundscape:\nAll audio is supplied externally by the user's audio workflow; the model must not generate any dialogue, sound effects, ambient noise, or music. Performance visuals only. @图1 Liu Xiangru keeps her lips closed throughout, not speaking, not singing; @图2 Qing and @图3 Fei keep their lips closed in the shared shots.\nnon_diegetic_music: N/A\n\n===== prompt_05 =====\nsubject_definitions:\n@图1 identifies Liu Xiangru: same young female streamer, 168 cm, black high ponytail, white cropped zip-up top, pleated skirt, knee socks and black platform shoes.\n@图4 identifies the handheld neon batons: a pair of frosted-glass tubes about 60 cm long, one neon cyan and one magenta, cold hard metal end caps, lit through the corridor section.\n@图6 identifies the handheld smoke flare: a cylindrical metal smoke stick, unlit at the hip until it is raised, then blasting dense cyan smoke on the rooftop.\n@图9 identifies the Neon Tube Corridor: narrow indoor corridor, vertical neon tubes on both walls, mirror-wet floor, far end lost in colored fog.\n@图10 identifies the Rainy Night Rooftop (雨夜天台): a night rooftop on a high-rise, wet floor covered in puddles, a chain-wrapped railing, distant city neon reduced to bokeh, cold white moonlight mixed with colored city spill, fine slanted rain.\n\nsummary:\n[reference generation + audio reference] The slow corridor phrase closes on suspended neon poses, then alone on the rainy rooftop through the long build, @图1 Liu Xiangru dances slow melodic waves and isolations in the rain, tension rising bar by bar toward the next drop, with intimate rain-and-water details. This clip is 12.000 seconds of screen time, locked to a 12-second clip at 127.96 BPM in 4/4.\n\nretention_analysis:\n@图1 (appears in [Shot 1] to [Shot 7]): fully_preserved - black ponytail and white outfit retained, now soaked with rain after the location change.\n@图4 (appears in [Shot 1]): fully_preserved - frosted tubes, cyan and magenta, metal end caps, both lit, lowered out of frame after the opening beat.\n@图6 (appears in [Shot 6]): fully_preserved - metal cylinder body, ignited cyan output at the tail.\n@图9 (appears in [Shot 1] to [Shot 4]): fully_preserved - vertical wall tubes, mirror floor and colored fog retained before the location change.\n@图10 (appears in [Shot 5] to [Shot 7]): fully_preserved - puddled deck, chain railing, city bokeh, moonlight and slanted rain retained.\n\ndetailed_description:\nSaturated cyan and magenta neon of @图9 diffused over a mirror floor, giving way to cold blue moonlight over @图10 with faint magenta and cyan city spill, rain streaks and glistening puddles, moody high-contrast photography, slow coiling energy that steadily tightens.\n[Shot 1] Carrying the held-high batons from the prior clip, both lit neon batons @图4 remain raised in @图1 Liu Xiangru's hands against the vertical light lines of @图9 for the opening beat, parallel vertical reflections sliding down the mirror floor; her chest stays lifted on the sustained phrase, ending as the batons begin their slow sweep down.\n[Shot 2] At 00:00.288, a soft cross-dissolve on the phrase boundary drifts to an extreme close-up of @图1 Liu Xiangru's face in profile in @图9. Her lowered lashes rise slowly and her gaze travels down the corridor @图9 rather than to the lens, the camera holding a gentle breathing handheld rhythm; on the suspended note she tilts her head a fraction, the neon trembling in her iris, ending in a held, distant look.\n[Shot 3] At 00:03.570, a match-on-action cut on the downbeat moves to a medium close-up from the front in @图9. The batons @图4 sweep down in a slow arc that continues across the cut as @图1 Liu Xiangru glides one smooth side-step, the camera trucks left to match her at slow speed; a slow body roll follows the falling melody, the batons @图4 folding in toward her chest, ending in a soft curved pose.\n[Shot 4] At 00:05.446, a jump cut on the downbeat tightens to an extreme close-up of @图1 Liu Xiangru's mouth and jaw in @图9. Her lips part with one quiet controlled breath on the beat, then seal as her chin lifts faintly, the camera pushing in with small amplitude at slow speed; the calm stillness already hiding the next build, ending on the held line of her jaw.\n[Shot 5] At 00:09.197, a medium close-up opens on @图1 Liu Xiangru under the rooftop sky of @图10, rain threading past her. On the downbeat she begins a slow shoulder isolation, the camera holding a breathing handheld rhythm as one hand lifts to let rain run across her palm; a chest breath-pulse follows the rising melodic phrase, ending as her hand closes.\n[Shot 6] At 00:11.072, an insert cut on the downbeat drops to an extreme close-up of @图1 Liu Xiangru's platform shoe in a puddle of @图10, the sole tapping a slow circle as ripples distort the neon reflection; the camera tilts along the ankle with small amplitude at slow speed, a small foot pop landing on the accent, ending as the water steadies.\n[Shot 7] The head of the next beat opens on a medium close-up of her torso in @图10, the circular ripple's momentum already carrying a slow body roll up @图1 Liu Xiangru's spine as the melodic phrase rises; the full railing-glide beat resolves in the following clip.\n\noverall_soundscape:\nAll audio is supplied externally by the user's audio workflow; the model must not generate any dialogue, sound effects, ambient noise, or music. Performance visuals only. @图1 Liu Xiangru keeps her lips closed throughout, not speaking, not singing.\nnon_diegetic_music: N/A\n\n===== prompt_06 =====\nsubject_definitions:\n@图1 identifies Liu Xiangru: same young female streamer, 168 cm, black high ponytail, white cropped zip-up top, pleated skirt, knee socks and black platform shoes, soaked with rain.\n@图6 identifies the handheld smoke flare: cylindrical metal smoke stick, ignited cyan on the rooftop, then carried into the transition.\n@图8 identifies the Neon Concrete Warehouse: open industrial volume, exposed concrete walls and columns, standing water, exposed trusses, hanging cyan and magenta neon tubes and smoke, reached at the tail of this clip.\n@图10 identifies the Rainy Night Rooftop: night rooftop deck, puddles, chain railing, distant city bokeh, moonlight and fine slanted rain.\n\nsummary:\n[reference generation + audio reference] The rooftop build keeps tightening through slow waves, isolations and a raised cyan flare, @图1 Liu Xiangru coiling one beat before the impact; the tail of the clip winds through the last rising phrase at the frame edge of the warehouse transition. This clip is 12.000 seconds of screen time, locked to a 12-second clip at 127.96 BPM in 4/4.\n\nretention_analysis:\n@图1 (appears in [Shot 1] to [Shot 6]): fully_preserved - black ponytail and white outfit retained, rain-soaked through the rooftop section.\n@图6 (appears in [Shot 3] to [Shot 5]): fully_preserved - metal cylinder body, ignited cyan output.\n@图8 (appears in [Shot 6]): fully_preserved - colored smoke and neon flaring at the frame edge during the transition.\n@图10 (appears in [Shot 1] to [Shot 5]): fully_preserved - puddled deck, chain railing, city bokeh, moonlight and slanted rain retained before the transition.\n\ndetailed_description:\nCold blue moonlight over @图10 with rain streaks and glistening puddles, the cyan smoke of @图6 curling past the shoulder, moody high-contrast photography giving way to a colored frame-edge flare of @图8; slow coiling energy that steadily tightens toward the drop.\n[Shot 1] Carrying the torso body roll from the prior clip, the slow wave continues up @图1 Liu Xiangru's spine on the rooftop @图10 as the melodic phrase rises, the camera arcing around her with small amplitude at slow speed; her hands trace the chain railing of @图10 and glide along it, ending in a slight back-arch.\n[Shot 2] At 00:03.292, a reaction cut on the downbeat moves to an extreme close-up of @图1 Liu Xiangru's face, rain running off her black bangs. Her eyes open and lift toward the distant city of @图10 on the beat, the camera pushing in with small amplitude at slow speed; her brow sets with growing intent, one breath held a fraction longer, ending on a hardening focus.\n[Shot 3] At 00:05.168, a match-on-action cut on the downbeat opens to a high-occupancy full-body shot from a low angle. @图1 Liu Xiangru steps wide through the puddles of @图10 as the same turning motion continues, a lit cyan smoke flare @图6 raised in her hand while the camera pedestals up with medium amplitude; on the accent her movements start to sharpen, two quicker isolations snapping through chest then shoulder, ending in a wide coiled stance.\n[Shot 4] At 00:07.044, an eyeline-match cut on the downbeat returns to a medium close-up following her gaze off-frame. @图1 Liu Xiangru's stare locks on the unseen destination as the next drop approaches, the cyan smoke of @图6 curling past her shoulder, the camera trucking right with small amplitude at medium speed; her shoulders coil and her jaw tightens, rain flicking off her chin, ending one beat before the impact.\n[Shot 5] At 00:11.264, an extreme close-up opens on @图1 Liu Xiangru's eyes on the rain-dark rooftop @图10, coiled and still. On the final pickup beat the camera pushes in with small amplitude at fast speed, rain trembling on her lashes as the muscles around her eye tighten, ending a breath before the impact.\n[Shot 6] The head of the transition beat holds a medium close-up as @图1 Liu Xiangru's shoulders lift through the last rising phrase, the camera pedestaling up with small amplitude; the colored smoke of @图6 and the neon of @图8 begin to flare at the frame edge, her body winding tighter, ending on the downbeat of the drop that resolves in the following clip.\n\noverall_soundscape:\nAll audio is supplied externally by the user's audio workflow; the model must not generate any dialogue, sound effects, ambient noise, or music. Performance visuals only. @图1 Liu Xiangru keeps her lips closed throughout, not speaking, not singing.\nnon_diegetic_music: N/A\n\n===== prompt_07 =====\nsubject_definitions:\n@图1 identifies Liu Xiangru: same young female streamer, 168 cm, black high ponytail, white cropped zip-up top, pleated skirt, knee socks and black platform shoes.\n@图2 identifies Qing: 23-year-old dancer with waist-length silver-white hair and ice-blue eyes, black turtleneck top and flare trousers, glowing cyan armband, seen in profile or partial framing.\n@图3 identifies Fei: female dancer in black hooded techwear suit, black face mask, glowing magenta armband, black platform boots, seen in profile or partial framing.\n@图4 identifies the handheld neon batons: a pair of frosted-glass tubes about 60 cm long, one cyan and one magenta, metal end caps, lit in the warehouse section.\n@图8 identifies the Neon Concrete Warehouse: open industrial volume, exposed concrete walls and columns, standing water, exposed trusses, hanging cyan and magenta neon tubes and smoke.\n@图10 identifies the Rainy Night Rooftop: night rooftop deck, puddles, chain railing, distant city bokeh, moonlight and slanted rain, retained only in the opening transition beat.\n\nsummary:\n[reference generation + audio reference] The rooftop build reaches its peak and the heavy drop fires through a hard transition into the warehouse, where @图1 Liu Xiangru and @图2 Qing and @图3 Fei unleash synchronized popping hits and formation work on every downbeat, lit batons @图4 striking upward in the middle phrase. This clip is 12.000 seconds of screen time, locked to a 12-second clip at 127.96 BPM in 4/4.\n\nretention_analysis:\n@图1 (appears in [Shot 1] to [Shot 6]): fully_preserved - black ponytail and white outfit retained across the location change.\n@图2 (appears in [Shot 2], [Shot 4], [Shot 5]): fully_preserved - silver-white hair and cyan armband retained.\n@图3 (appears in [Shot 2], [Shot 4], [Shot 5]): fully_preserved - black hood, face mask, magenta armband and platform boots retained.\n@图4 (appears in [Shot 5]): fully_preserved - frosted tubes, cyan and magenta, metal end caps, lit.\n@图8 (appears in [Shot 2] to [Shot 6]): fully_preserved - concrete columns, standing water, trusses, neon tubes and smoke retained after the transition.\n@图10 (appears in [Shot 1]): fully_preserved - wet deck, railing, rain and city bokeh retained in the opening transition beat.\n\ndetailed_description:\nCold rooftop rain of @图10 giving way to the saturated cyan and magenta neon hard light of @图8, a sharp energy jump at the drop, aggressive dynamic photography, maximum-impact performance.\n[Shot 1] Carrying the wind-up from the prior clip, @图1 Liu Xiangru's shoulders lift through the last rising phrase at the rooftop edge of @图10, her body winding tighter as the colored smoke and warehouse neon of @图8 flare at the frame edge; she ends coiled on the downbeat of the drop, the burst transition resolving in the next shot.\n[Shot 2] At 00:02.546, a flash cut with a white-and-cyan burst on the downbeat of the drop snaps into the warehouse @图8 to a high-occupancy full-body shot, @图1 Liu Xiangru filling the frame. She fires a full-body hit on the beat as the camera shakes strongly and pushes in fast; @图2 Qing and @图3 Fei land on either side a beat later, all three bouncing low in a tight triangle, ending in a locked wide stance.\n[Shot 3] At 00:03.953, a match-on-action cut on the downbeat moves to a close-up from a side angle. @图1 Liu Xiangru's downward arm strike continues across the cut through the neon haze of @图8, the camera trucks right with medium amplitude at fast speed; two quick forearm pops tick on the off-beats and a head snap lands on the accent, the black ponytail whipping, ending on a bent-wrist lock.\n[Shot 4] At 00:07.704, a cross-cutting jump on the downbeat switches to a medium shot of the trio. @图2 Qing and @图3 Fei raise lit neon batons @图4 and strike them upward in unison on the beat as @图1 Liu Xiangru centers a sharp chest pop, the camera arcing around with medium amplitude at fast speed; a cannon ripple passes through all three, ending in parallel arm frames.\n[Shot 5] At 00:09.579, a reaction cut on the downbeat returns to a close-up of @图1 Liu Xiangru's face through drifting smoke of @图8. Her narrowed eyes hold the lens and her jaw sets on the beat, the camera holding static for a half beat then a slight push; the next hit already coiling at her shoulders, ending as her posture tightens forward.\n[Shot 6] The head of the next beat opens on a medium shot in the warehouse @图8, @图1 Liu Xiangru driving the tail of the prior drop and gliding low across the floor; she lands a sharp arm strike as the camera trucks left with medium amplitude at fast speed, @图2 Qing and @图3 Fei flanking her, two quick pops ticking through her shoulders, ending as the phrase begins to pull back and resolves in the following clip.\n\noverall_soundscape:\nAll audio is supplied externally by the user's audio workflow; the model must not generate any dialogue, sound effects, ambient noise, or music. Performance visuals only. @图1 Liu Xiangru, @图2 Qing and @图3 Fei keep their lips closed throughout, not speaking, not singing.\nnon_diegetic_music: N/A\n\n===== prompt_08 =====\nsubject_definitions:\n@图1 identifies Liu Xiangru: same young female streamer, 168 cm, black high ponytail, white cropped zip-up top, pleated skirt, knee socks and black platform shoes.\n@图2 identifies Qing: 23-year-old dancer with waist-length silver-white hair and ice-blue eyes, black turtleneck top and flare trousers, glowing cyan armband, seen in profile or partial framing.\n@图3 identifies Fei: female dancer in black hooded techwear suit, black face mask, glowing magenta armband, black platform boots, seen in profile or partial framing.\n@图5 identifies the metal folding chair: a matte black steel-tube folding chair about 85 cm tall with fine scratches and cold specular highlights, standing folded near the concrete columns.\n@图8 identifies the Neon Concrete Warehouse: open industrial volume, exposed concrete walls and columns, standing water, exposed trusses, hanging cyan and magenta neon tubes and smoke.\n\nsummary:\n[reference generation + audio reference] Through the one-bar fill and the next drop, @图1 Liu Xiangru and @图2 Qing and @图3 Fei sustain a hard warehouse phrase with glides, quick turns and stacked hits, the pull-back and re-eruption clearly mapped to the bars; a folded chair @图5 passes through a side close-up in the middle phrase. This clip is 12.000 seconds of screen time, locked to a 12-second clip at 127.96 BPM in 4/4.\n\nretention_analysis:\n@图1 (appears in [Shot 1] to [Shot 6]): fully_preserved - black ponytail and white outfit retained throughout.\n@图2 (appears in [Shot 3], [Shot 5]): fully_preserved - silver-white hair and cyan armband retained.\n@图3 (appears in [Shot 3], [Shot 5]): fully_preserved - black hood, face mask, magenta armband and platform boots retained.\n@图5 (appears in [Shot 4]): fully_preserved - matte black frame, folded, fine scratches and cold highlights retained.\n@图8 (appears in [Shot 1] to [Shot 6]): fully_preserved - concrete, standing water, trusses, neon tubes and smoke retained.\n\ndetailed_description:\nNeon hard light over the wet concrete of @图8, smoke thinning briefly during the fill then surging again, crisp high-contrast photography, relentless propulsive energy with one deliberate pull-back.\n[Shot 1] Carrying the low glide and arm strike from the prior clip, @图1 Liu Xiangru continues the tail of the prior drop in the warehouse @图8, two quick pops ticking through her shoulders; her movements then slow as the phrase begins to pull back, ending coiled at the edge of the fill.\n[Shot 2] At 00:00.862, a match-on-action cut on the downbeat moves to a close-up from a low angle. The same glide continues across the cut while @图1 Liu Xiangru's movements slow into a controlled wave during the fill, the camera pushing in with small amplitude at slow speed; the neon of @图8 softens across her black ponytail, one breath-pulse rising and falling, ending coiled and still.\n[Shot 3] At 00:02.737, a flash cut on the downbeat of the re-eruption snaps to a medium shot of the full formation. All three hit in unison on the beat, the camera shaking slightly and pedestaling up with medium amplitude; @图1 Liu Xiangru fires a quick turn that lands on the accent while @图2 Qing and @图3 Fei mirror the opposite way, ending in a sharp diagonal pose.\n[Shot 4] At 00:06.020, a match cut on the moving arm line transitions to a close-up from the side. @图1 Liu Xiangru's arm sweeps past the folded chair @图5 in a smooth arc following the rising phrase, the camera arcing around with small amplitude at medium speed; a forearm isolation ticks three times on the off-beats, then a head snap lands hard, ending on a locked wrist.\n[Shot 5] At 00:07.895, a cross-cutting jump on the downbeat switches to a medium shot facing the trio. A cannon ripple travels from @图2 Qing through @图1 Liu Xiangru to @图3 Fei, each popping the same frame one beat apart, the camera trucking right with medium amplitude at fast speed; on the final accent all three chest-pop together and slide into a V, ending in synchronized poses.\n[Shot 6] The tail of the segment holds an extreme close-up of @图1 Liu Xiangru's eyes. The next bar's drive leads the picture as her stare hardens on the beat, the camera pushing in small at fast speed with a faint shake; two quick hits tense at the edge of her jaw, ending on a cold unblinking hold that carries into the next clip.\n\noverall_soundscape:\nAll audio is supplied externally by the user's audio workflow; the model must not generate any dialogue, sound effects, ambient noise, or music. Performance visuals only. @图1 Liu Xiangru, @图2 Qing and @图3 Fei keep their lips closed throughout, not speaking, not singing.\nnon_diegetic_music: N/A\n\n===== prompt_09 =====\nsubject_definitions:\n@图1 identifies Liu Xiangru: same young female streamer, 168 cm, black high ponytail, white cropped zip-up top, pleated skirt, knee socks and black platform shoes.\n@图2 identifies Qing: 23-year-old dancer with waist-length silver-white hair and ice-blue eyes, black turtleneck top and flare trousers, glowing cyan armband, seen in profile or partial framing.\n@图3 identifies Fei: female dancer in black hooded techwear suit, black face mask, glowing magenta armband, black platform boots, seen in profile or partial framing.\n@图6 identifies the handheld smoke flare: a cylindrical metal smoke stick that blasts dense cyan or magenta smoke once ignited, both flares lit in the tail of this clip.\n@图7 identifies the Black Box LED Stage: a sealed pure-black space, cold white spotlights on a top truss, a full-wall LED pixel screen behind the performers, dark high-reflectance floor with thin haze, no natural light.\n\nsummary:\n[reference generation + audio reference] Under moving spotlights on the black LED stage, @图1 Liu Xiangru leads the tail of one drop and, after a tight fill, detonates the next with @图2 Qing and @图3 Fei in a flare-lit, high-contrast formation; the lit armbands snap upward at the very end. This clip is 12.000 seconds of screen time, locked to a 12-second clip at 127.96 BPM in 4/4.\n\nretention_analysis:\n@图1 (appears in [Shot 1] to [Shot 6]): fully_preserved - black ponytail and white outfit retained under the stage lights.\n@图2 (appears in [Shot 2], [Shot 5]): fully_preserved - silver-white hair and cyan armband retained.\n@图3 (appears in [Shot 5]): fully_preserved - black hood, face mask, magenta armband and platform boots retained.\n@图6 (appears in [Shot 5] to [Shot 6]): fully_preserved - metal cylinder body, both flares ignited, cyan and magenta output.\n@图7 (appears in [Shot 1] to [Shot 6]): fully_preserved - black box volume, truss spotlights, LED pixel wall and haze retained.\n\ndetailed_description:\nCold white spotlights of @图7 cutting through dark haze with cyan and magenta LED accents, hard beam edges and strong reflections, dramatic dynamic photography, high energy with a taut fill at the center.\n[Shot 1] The cold unblinking hold from the prior clip resolves as two quick hits tense at the edge of @图1 Liu Xiangru's jaw, her stare hardening in the dark warehouse frame for a single beat before the scene hands over to the stage.\n[Shot 2] At 00:01.522, a medium close-up opens on @图1 Liu Xiangru inside a single spotlight cone of @图7 with @图2 Qing held in shadow at the edge of the beam, finishing the prior phrase. On the downbeat she lands a clean shoulder pop as the camera pushes in with small amplitude at medium speed, the LED wall of @图7 pulsing behind her; a slow arm wave follows the falling phrase, ending as the light narrows.\n[Shot 3] At 00:05.273, a match cut on the circular spotlight pool of @图7 transitions to a high-occupancy full-body shot from a low angle. On the downbeat @图1 Liu Xiangru holds a low groove through the fill, the camera pedestaling down with small amplitude at slow speed while her knees bounce tightly; one hand dime-stops at her chest, tension gathering in the dark, ending coiled at the bottom.\n[Shot 4] At 00:07.149, a flash cut on the downbeat of the new drop snaps to an extreme close-up of @图1 Liu Xiangru's face as the spotlights of @图7 flare. Her eyes snap open on the beat and the camera shakes slightly, pushing in fast; a sharp jaw-tension hit and a single head jolt land on the accent, ending on a hard glare.\n[Shot 5] At 00:11.369, a match-on-action cut on the downbeat moves to a medium close-up from the side. The same arm strike of @图1 Liu Xiangru continues across the cut as @图2 Qing and @图3 Fei light both smoke flares @图6, the camera trucking right with medium amplitude at fast speed through the colored smoke; two quick forearm pops tick on the off-beats, ending on a locked frame.\n[Shot 6] The head of the next beat opens on an extreme close-up of the two glowing armbands - cyan on @图2 Qing's left forearm, magenta on @图3 Fei's - snapping upward in unison, their colored light sliding across @图1 Liu Xiangru's white zip-up top; the trio chest-pop and staggered pose resolve in the following clip.\n\noverall_soundscape:\nAll audio is supplied externally by the user's audio workflow; the model must not generate any dialogue, sound effects, ambient noise, or music. Performance visuals only. @图1 Liu Xiangru, @图2 Qing and @图3 Fei keep their lips closed throughout, not speaking, not singing.\nnon_diegetic_music: N/A\n\n===== prompt_10 =====\nsubject_definitions:\n@图1 identifies Liu Xiangru: same young female streamer, 168 cm, black high ponytail, white cropped zip-up top, pleated skirt, knee socks and black platform shoes.\n@图2 identifies Qing: 23-year-old dancer with waist-length silver-white hair and ice-blue eyes, black turtleneck top and flare trousers, glowing cyan armband, seen in profile or partial framing.\n@图3 identifies Fei: female dancer in black hooded techwear suit, black face mask, glowing magenta armband, black platform boots, seen in profile or partial framing.\n@图4 identifies the handheld neon batons: a pair of frosted-glass tubes about 60 cm long, one cyan and one magenta, metal end caps, lit in the corridor section.\n@图6 identifies the handheld smoke flare: cylindrical metal smoke stick, both flares ignited at the opening of this clip, cyan and magenta smoke swirling through the beams.\n@图7 identifies the Black Box LED Stage: sealed pure-black space, truss spotlights, LED pixel wall and haze, retained in the opening transition.\n@图9 identifies the Neon Tube Corridor: narrow indoor corridor, vertical neon tubes on both walls, mirror-wet floor, far end lost in colored fog.\n\nsummary:\n[reference generation + audio reference] The flare-lit stage formation closes on a charged hold, then the last hard hits dissolve into the long break in the neon corridor, where @图1 Liu Xiangru dances alone with slow waves, glides and suspended poses, the stillness slowly rebuilding pressure toward the final drop. This clip is 12.000 seconds of screen time, locked to a 12-second clip at 127.96 BPM in 4/4.\n\nretention_analysis:\n@图1 (appears in [Shot 1] to [Shot 6]): fully_preserved - black ponytail and white outfit retained, movement turning fluid and slow after the location change.\n@图2 (appears in [Shot 1]): fully_preserved - silver-white hair and cyan armband retained.\n@图3 (appears in [Shot 1]): fully_preserved - black hood, face mask and magenta armband retained.\n@图4 (appears in [Shot 5]): fully_preserved - frosted tubes, cyan and magenta, metal end caps, lit.\n@图6 (appears in [Shot 1] to [Shot 2]): fully_preserved - metal cylinder body, both flares ignited, smoke drifting out of frame.\n@图7 (appears in [Shot 1] to [Shot 2]): fully_preserved - black box volume, spotlights, LED wall and haze retained before the cut.\n@图9 (appears in [Shot 3] to [Shot 6]): fully_preserved - vertical wall tubes, mirror floor and colored fog retained.\n\ndetailed_description:\nColored smoke of @图6 swirling through the beam shafts of @图7, giving way to cyan and magenta neon of @图9 diffused in haze over a mirror floor; softer contrast and slower tempo, cinematic photography, suspended, breath-led energy with a subtle tightening toward the end.\n[Shot 1] Carrying the upward armband snap from the prior clip, the camera pulls out fast to a medium shot as the trio @图1 @图2 @图3 chest-pops together on the accent in @图7, the white fabric flashing once as the neon sweeps past, smoke of @图6 swirling through the beam shafts, ending in a staggered three-level pose.\n[Shot 2] At 00:01.245, a reaction cut on the downbeat returns to a medium close-up of @图1 Liu Xiangru's upper body. Her gaze holds the lens through the last drifting smoke of @图6 as she draws a slow arm back into a ready coil, the camera holding a breathing handheld rhythm; the energy stays charged rather than relaxing, ending as her shoulder tightens for the next phrase.\n[Shot 3] At 00:04.996, a high-occupancy full-body shot opens on @图1 Liu Xiangru at the entrance of the Neon Tube Corridor @图9, the final hard hit of the prior drop landing on the downbeat; she holds the pose a beat as the camera pedestals down with small amplitude, then releases into a slow body roll on the next beat, the camera pushing in at slow speed, ending as her shoulders soften.\n[Shot 4] At 00:06.871, an L-cut on the downbeat drifts to an extreme close-up of @图1 Liu Xiangru's hand on the mirror floor of @图9, fingertips tracing the reflected neon as the camera tilts along the hand at slow speed; a slow arm wave follows the rising phrase, ending as her fingers lift.\n[Shot 5] At 00:10.623, a match cut on the vertical light lines of @图9 transitions to a medium shot. On the downbeat both lit batons @图4 rise in a slow symmetrical arc, the camera arcing around her with small amplitude at slow speed; a breath-pulse lifts her chest on the sustained note, ending with the batons @图4 held high.\n[Shot 6] The head of the next beat opens on an extreme close-up of @图1 Liu Xiangru's face in profile in @图9, lashes lowered then rising as her gaze travels down the hall; the distant, focusing look resolves in the following clip.\n\noverall_soundscape:\nAll audio is supplied externally by the user's audio workflow; the model must not generate any dialogue, sound effects, ambient noise, or music. Performance visuals only. @图1 Liu Xiangru, @图2 Qing and @图3 Fei keep their lips closed throughout, not speaking, not singing.\nnon_diegetic_music: N/A\n\n===== prompt_11 =====\nsubject_definitions:\n@图1 identifies Liu Xiangru: same young female streamer, 168 cm, black high ponytail, white cropped zip-up top, pleated skirt, knee socks and black platform shoes.\n@图4 identifies the handheld neon batons: a pair of frosted-glass tubes about 60 cm long, one cyan and one magenta, metal end caps, lit through the corridor build.\n@图8 identifies the Neon Concrete Warehouse: open industrial volume, exposed concrete walls and columns, standing water, exposed trusses, hanging cyan and magenta neon tubes and smoke, reached at the tail of this clip.\n@图9 identifies the Neon Tube Corridor: narrow indoor corridor, vertical neon tubes on both walls, mirror-wet floor, far end lost in colored fog, retained before the cut.\n\nsummary:\n[reference generation + audio reference] The corridor build tightens from slow waves into sharper isolations, @图1 Liu Xiangru winding through the final build bars; the head of the final drop preps a deep crouch in the corridor, and the bright burst transition toward the warehouse begins at the very end. This clip is 12.000 seconds of screen time, locked to a 12-second clip at 127.96 BPM in 4/4.\n\nretention_analysis:\n@图1 (appears in [Shot 1] to [Shot 7]): fully_preserved - black ponytail and white outfit retained across the building tension.\n@图4 (appears in [Shot 2]): fully_preserved - frosted tubes, cyan and magenta, metal end caps, lit, swept down out of frame.\n@图8 (appears in [Shot 7]): fully_preserved - shadows and neon haze of the warehouse entering at the burst transition.\n@图9 (appears in [Shot 1] to [Shot 6]): fully_preserved - wall tubes, mirror floor and colored haze retained before the cut.\n\ndetailed_description:\nColored corridor haze of @图9 with trembling neon reflections on the mirror floor, contrast rising as the isolations sharpen, aggressive building tension that peaks in the deep crouch; the bright cyan-white burst at the tail opens toward the hard neon and deep shadow of @图8.\n[Shot 1] Carrying the profile face close-up from the prior clip, @图1 Liu Xiangru's gaze travels down the hall of @图9, the neon trembling in her iris through the suspended note, ending on a distant, focusing look.\n[Shot 2] At 00:00.029, a match-on-action cut on the downbeat moves to a medium shot from the front in @图9. The batons @图4 sweep down in a slow arc that continues across the cut as @图1 Liu Xiangru glides a side-step, the camera trucking left at slow speed; her movements begin to sharpen, a quicker isolation snapping through the shoulder, ending in a half-coiled pose.\n[Shot 3] At 00:03.312, a reaction cut on the downbeat tightens to a close-up of @图1 Liu Xiangru's face, her eyes now locking back onto the lens with growing intent as the camera pushes in with small amplitude at medium speed; her jaw sets and a faint exhale marks the rising pressure, ending coiled and focused.\n[Shot 4] At 00:07.063, a medium shot opens on @图1 Liu Xiangru in the corridor @图9, winding through the final build bars. On the downbeat her shoulder isolation sharpens as the camera pushes in with small amplitude at medium speed, the neon reflections trembling on the mirror floor, ending as her coil tightens.\n[Shot 5] At 00:08.938, an insert cut on the downbeat jumps to an extreme close-up of @图1 Liu Xiangru's hand and platform shoe, fingers curling then striking a half-fist on the beat, the camera tilting up along her arm with small amplitude at fast speed; two quick ticks land on the off-beats, ending on a clenched wrist.\n[Shot 6] At 00:10.345, a match cut on the vertical neon line of @图9 transitions to a high-occupancy full-body shot, @图1 Liu Xiangru's figure filling the frame as she drops into a deep preparatory crouch on the accent, the camera pedestaling down with medium amplitude; held low and still, the corridor light flaring behind her, ending at the bottom of the coil.\n[Shot 7] The head of the final beat opens with a flash cut in a bright cyan-white burst, moving toward the warehouse @图8 to a close-up of @图1 Liu Xiangru's face and shoulders in the dark; she holds the coiled stillness for two beats, the full-body hit of the final drop resolving in the following clip.\n\noverall_soundscape:\nAll audio is supplied externally by the user's audio workflow; the model must not generate any dialogue, sound effects, ambient noise, or music. Performance visuals only. @图1 Liu Xiangru keeps her lips closed throughout, not speaking, not singing.\nnon_diegetic_music: N/A\n\n===== prompt_12 =====\nsubject_definitions:\n@图1 identifies Liu Xiangru: same young female streamer, 168 cm, black high ponytail, white cropped zip-up top, pleated skirt, knee socks and black platform shoes.\n@图2 identifies Qing: 23-year-old dancer with waist-length silver-white hair and ice-blue eyes, black turtleneck top and flare trousers, glowing cyan armband, seen in profile or partial framing.\n@图3 identifies Fei: female dancer in black hooded techwear suit, black face mask, glowing magenta armband, black platform boots, seen in profile or partial framing.\n@图6 identifies the handheld smoke flare: cylindrical metal smoke stick, both flares ignited behind @图1 at the peak hit, dense colored smoke sweeping past.\n@图8 identifies the Neon Concrete Warehouse: open industrial volume, exposed concrete walls and columns, standing water, exposed trusses, hanging cyan and magenta neon tubes and smoke.\n\nsummary:\n[reference generation + audio reference] The final drop detonates on @图1 Liu Xiangru's full-body hit in the warehouse, @图2 Qing and @图3 Fei converging into the strongest formation of the film; the peak hit holds through the opening phrase of the final warehouse sequence, every strike landing on the downbeat. This clip is 12.000 seconds of screen time, locked to a 12-second clip at 127.96 BPM in 4/4.\n\nretention_analysis:\n@图1 (appears in [Shot 1] to [Shot 6]): fully_preserved - black ponytail and white outfit retained across the peak sequence.\n@图2 (appears in [Shot 2], [Shot 3], [Shot 4]): fully_preserved - silver-white hair and cyan armband retained.\n@图3 (appears in [Shot 2], [Shot 3], [Shot 4]): fully_preserved - black hood, face mask, magenta armband and platform boots retained.\n@图6 (appears in [Shot 3]): fully_preserved - metal cylinder body, both flares ignited, colored smoke sweeping past.\n@图8 (appears in [Shot 1] to [Shot 6]): fully_preserved - concrete columns, standing water, trusses, neon tubes and smoke retained.\n\ndetailed_description:\nThe hard neon and deep shadow of @图8, a white-hot energy burst at the final drop, smoke surging around the lit flares, aggressive dynamic photography, peak performance intensity.\n[Shot 1] Carrying the coiled stillness from the prior clip, @图1 Liu Xiangru holds two beats of stillness in the dark of @图8, then on the final drop's downbeat unleashes a full-body hit, the camera shaking strongly and pushing in fast; her eyes flare open and her head snaps up, ending on the struck, rigid pose.\n[Shot 2] At 00:02.096, a match-on-action cut on the downbeat pulls to a medium shot of the whole formation. The hit's momentum of @图1 Liu Xiangru continues as @图2 Qing and @图3 Fei converge from the shadows of @图8 and land on either side, all three bouncing low in a tight diamond, the camera arcing around with large amplitude at fast speed; a cannon ripple and a synchronized chest pop land on the accent, ending in parallel arm frames.\n[Shot 3] At 00:03.972, a reaction cut on the downbeat snaps to an extreme close-up of @图1 Liu Xiangru's face as both smoke flares @图6 ignite behind her, colored smoke sweeping past. Her glare locks onto the lens on the beat, the camera holding static for a half beat then a small fast push; the intensity stays at its peak, ending with a sharp, breath-held stare.\n[Shot 4] At 00:07.723, a medium close-up opens on @图1 Liu Xiangru mid-phrase in the warehouse @图8, landing a sharp arm strike on the downbeat as the camera trucks left with medium amplitude at fast speed, @图2 Qing and @图3 Fei flanking her; a quick chest pop and a shoulder isolation stack on the accent, ending on a bent-arm frame.\n[Shot 5] At 00:09.599, a match-on-action cut on the downbeat moves to an extreme close-up of @图1 Liu Xiangru's hand and forearm. The same strike continues across the cut, a forearm pop ticking twice on the off-beats as the camera pushes in with small amplitude at fast speed and shakes slightly; the wave climbs to her wrist, ending on a locked fist.\n[Shot 6] The head of the next beat opens on a high-occupancy full-body shot from a low angle, all three dancers @图1 @图2 @图3 filling the frame in a wide V; they hit in unison on the beat, the camera pedestaling up with medium amplitude, the quick turn and mirror diagonal resolving in the following clip.\n\noverall_soundscape:\nAll audio is supplied externally by the user's audio workflow; the model must not generate any dialogue, sound effects, ambient noise, or music. Performance visuals only. @图1 Liu Xiangru, @图2 Qing and @图3 Fei keep their lips closed throughout, not speaking, not singing.\nnon_diegetic_music: N/A\n\n===== prompt_13 =====\nsubject_definitions:\n@图1 identifies Liu Xiangru: same young female streamer, 168 cm, black high ponytail, white cropped zip-up top, pleated skirt, knee socks and black platform shoes.\n@图2 identifies Qing: 23-year-old dancer with waist-length silver-white hair and ice-blue eyes, black turtleneck top and flare trousers, glowing cyan armband, seen in profile or partial framing.\n@图3 identifies Fei: female dancer in black hooded techwear suit, black face mask, glowing magenta armband, black platform boots, seen in profile or partial framing.\n@图4 identifies the handheld neon batons: a pair of frosted-glass tubes about 60 cm long, one cyan and one magenta, metal end caps, lit in the re-eruption phrase.\n@图7 identifies the Black Box LED Stage: sealed pure-black space, cold white truss spotlights, full-wall LED pixel screen over a dark reflective floor, reached at the tail of this clip.\n@图8 identifies the Neon Concrete Warehouse: open industrial volume, exposed concrete walls and columns, standing water, exposed trusses, hanging cyan and magenta neon tubes and smoke.\n\nsummary:\n[reference generation + audio reference] At peak warehouse energy @图1 Liu Xiangru and @图2 Qing and @图3 Fei drive the final drop's hardest phrase, pull through one tight fill, then strike back into a final synchronized formation on the re-eruption; the tail of the clip wipes out toward the black LED stage for the closing bars. This clip is 12.000 seconds of screen time, locked to a 12-second clip at 127.96 BPM in 4/4.\n\nretention_analysis:\n@图1 (appears in [Shot 1] to [Shot 6]): fully_preserved - black ponytail and white outfit retained.\n@图2 (appears in [Shot 1], [Shot 3], [Shot 4]): fully_preserved - silver-white hair and cyan armband retained.\n@图3 (appears in [Shot 1], [Shot 3], [Shot 4]): fully_preserved - black hood, face mask, magenta armband and platform boots retained.\n@图4 (appears in [Shot 4]): fully_preserved - frosted tubes, cyan and magenta, metal end caps, lit.\n@图7 (appears in [Shot 6]): fully_preserved - black box volume and LED pixel wall retained at the location change.\n@图8 (appears in [Shot 1] to [Shot 5]): fully_preserved - concrete, standing water, trusses, neon tubes and smoke retained before the wipe.\n\ndetailed_description:\nHard cyan and magenta neon over the wet concrete of @图8, smoke surging with a brief thinning at the fill, maximum-contrast photography, relentless peak energy; the cold white key of @图7 entering at the tail.\n[Shot 1] Carrying the wide V hit from the prior clip, @图1 Liu Xiangru's quick turn lands on the accent while @图2 Qing and @图3 Fei mirror the opposite way in @图8, ending in a sharp diagonal.\n[Shot 2] At 00:01.819, a J-cut on the downbeat pulls to a close-up from the side as the phrase pulls into the fill. @图1 Liu Xiangru's movements slow into a controlled wave, the camera arcing around with small amplitude at slow speed; one breath-pulse rises and falls in the thinning smoke of @图8, ending coiled and still.\n[Shot 3] At 00:03.694, a cross-cutting jump on the downbeat of the re-eruption switches to a medium shot of the trio in @图8. @图2 Qing and @图3 Fei raise lit batons @图4 and strike them upward as @图1 Liu Xiangru fires a full-body hit on the beat, the camera shaking and arcing around with medium amplitude at fast speed; a cannon ripple passes through, ending in parallel arm frames.\n[Shot 4] At 00:07.446, a reaction cut on the downbeat returns to a close-up of @图1 Liu Xiangru's face in @图8, narrowed eyes holding the lens as her jaw sets, the camera holding static for a half beat then a small push; the energy remains fully charged, ending as her posture tightens for the closing bars.\n[Shot 5] At 00:11.666, a medium shot opens on @图1 Liu Xiangru and @图2 Qing and @图3 Fei in a tight formation under the spotlights as the scene hands over toward the Black Box LED Stage @图7, the last hard hits landing on the downbeat; the camera pushes in with medium amplitude at fast speed, all three chest-pop in unison on the accent, ending on a locked arm frame that resolves in the following clip.\n[Shot 6] The head of the side-angle beat holds the arm frame across the handover, the camera beginning to truck right with small amplitude at medium speed; the two quick shoulder pops and bent-wrist lock resolve in the final clip.\n\noverall_soundscape:\nAll audio is supplied externally by the user's audio workflow; the model must not generate any dialogue, sound effects, ambient noise, or music. Performance visuals only. @图1 Liu Xiangru, @图2 Qing and @图3 Fei keep their lips closed throughout, not speaking, not singing.\nnon_diegetic_music: N/A\n\n===== prompt_14 =====\nsubject_definitions:\n@图1 identifies Liu Xiangru: same young female streamer, 168 cm, black high ponytail, white cropped zip-up top, pleated skirt, knee socks and black platform shoes.\n@图2 identifies Qing: 23-year-old dancer with waist-length silver-white hair and ice-blue eyes, black turtleneck top and flare trousers, glowing cyan armband, seen in profile or partial framing, then swallowed by the dark.\n@图3 identifies Fei: female dancer in black hooded techwear suit, black face mask, glowing magenta armband, black platform boots, seen in profile or partial framing, then swallowed by the dark.\n@图7 identifies the Black Box LED Stage: a sealed pure-black space, cold white spotlights on a top truss, a full-wall LED pixel screen, dark high-reflectance floor with thin haze, no natural light, dimming row by row to black.\n\nsummary:\n[reference generation + audio reference] On the black LED stage the final bars drive one last tight formation, then as the music collapses, the lights and the LED wall fade down around @图1 Liu Xiangru, ending on a held close pose before the black fade-out. This clip is 10.949 seconds of screen time, locked to the final tail clip at 127.96 BPM in 4/4.\n\nretention_analysis:\n@图1 (appears in [Shot 1] to [Shot 5]): fully_preserved - black ponytail and white outfit retained through the fade.\n@图2 (appears in [Shot 1], [Shot 2], [Shot 4]): fully_preserved - silver-white hair and cyan armband retained, then swallowed by the dark.\n@图3 (appears in [Shot 1], [Shot 2], [Shot 4]): fully_preserved - black hood, face mask, magenta armband and platform boots retained, then swallowed by the dark.\n@图7 (appears in [Shot 1] to [Shot 5]): fully_preserved - black box volume, truss spotlights, LED pixel wall, dimming row by row to black.\n\ndetailed_description:\nCold white spotlights and cyan-magenta LED accents of @图7 in dark haze, hard light softening and dimming as the energy collapses, dramatic photography, final force giving way to a controlled fade.\n[Shot 1] Carrying the locked arm frame from the prior clip, a match-on-action cut on the downbeat moves to a close-up from a side angle in @图7. The arm frame continues across the cut as the camera trucks right with small amplitude at medium speed; two quick shoulder pops tick on the off-beats, the black ponytail of @图1 Liu Xiangru swinging, ending on a bent-wrist lock.\n[Shot 2] At 00:01.541, a flash cut on the downbeat snaps to a high-occupancy full-body shot from a low angle, the trio @图1 @图2 @图3 filling the frame in a wide stance. They fire one final synchronized hit on the beat, the camera pedestals up with medium amplitude and shakes slightly, ending at the top of the struck pose.\n[Shot 3] At 00:03.886, a reaction cut on the downbeat moves to an extreme close-up of @图1 Liu Xiangru's face. Her hard glare holds the lens for a beat, then the focus softens as the music begins to collapse, the camera pushing in with small amplitude at slow speed; one slow exhale and a faint release of the jaw, ending as her lashes lower.\n[Shot 4] At 00:05.761, a match cut on the dimming spotlight pool of @图7 transitions to a medium shot. @图2 Qing and @图3 Fei step back and dissolve into the dark on the falling phrase while @图1 Liu Xiangru holds a final slow arm curve, the camera arcing around with small amplitude at slow speed; the LED pixel wall of @图7 dims row by row, ending on her alone in a narrow light pool.\n[Shot 5] At 00:09.981, a slow fade-out on the final downbeat holds a close-up of @图1 Liu Xiangru's face, her last pose still energized rather than collapsing; the spotlight and the LED wall of @图7 fade to black around her, the camera static as the frame darkens, ending fully black on the final beat.\n\noverall_soundscape:\nAll audio is supplied externally by the user's audio workflow; the model must not generate any dialogue, sound effects, ambient noise, or music. Performance visuals only. @图1 Liu Xiangru, @图2 Qing and @图3 Fei keep their lips closed throughout, not speaking, not singing.\nnon_diegetic_music: N/A\n\n===== 分镜列表结束 =====\n\n"
+   },
+   "bgcolor": "rgba(0,0,0,0)"
+  },
+  {
+   "id": 101,
+   "type": "BSAI_Magi2_TwoStagePrompt",
+   "pos": [
+    60,
+    380
+   ],
+   "size": [
+    440,
+    780
+   ],
+   "flags": {},
+   "order": 0,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "qwen_model",
+     "type": "BSAI_QWEN_MODEL",
+     "link": 9
+    },
+    {
+     "name": "image_1",
+     "type": "IMAGE",
+     "link": null
+    },
+    {
+     "name": "image_2",
+     "type": "IMAGE",
+     "link": null
+    },
+    {
+     "name": "image_3",
+     "type": "IMAGE",
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "preview_prompt",
+     "type": "STRING",
+     "links": [
+      10
+     ],
+     "slot_index": 0
+    },
+    {
+     "name": "refiner_prompt",
+     "type": "STRING",
+     "links": [
+      11
+     ],
+     "slot_index": 1
+    },
+    {
+     "name": "caption_json",
+     "type": "STRING",
+     "links": null,
+     "slot_index": 2
+    },
+    {
+     "name": "report",
+     "type": "STRING",
+     "links": null,
+     "slot_index": 3
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "BSAI_Magi2_TwoStagePrompt"
+   },
+   "title": "⓪ 两段式提示词（LLM 一键生成 → 自动填入 ① Preview / ② Refiner）",
+   "widgets_values": [
+    "雨夜霓虹街，一个女人撑透明伞在湿街面走过，镜头跟着她的脚，最后停在招牌前的呼吸。",
+    "I2V 图生视频（官方 i2v 八键）",
+    "Medium 中补（推荐）",
+    "自动判定",
+    10.0,
+    "[Core concept] 分块（084 模板）",
+    1400,
+    12288,
+    0.55,
+    0,
+    true,
+    true,
+    "",
+    "shot01",
+    "",
+    1
+   ],
+   "color": "#232",
+   "bgcolor": "#353"
+  }
+ ],
+ "links": [
+  [
+   1,
+   2,
+   1,
+   3,
+   4,
+   "STRING"
+  ],
+  [
+   6,
+   10,
+   0,
+   7,
+   0,
+   "STRING"
+  ],
+  [
+   7,
+   7,
+   0,
+   8,
+   0,
+   "*"
+  ],
+  [
+   8,
+   9,
+   0,
+   10,
+   0,
+   "BSAI_QWEN_MODEL"
+  ],
+  [
+   2,
+   3,
+   0,
+   4,
+   0,
+   "VIDEO"
+  ],
+  [
+   9,
+   9,
+   0,
+   101,
+   0,
+   "BSAI_QWEN_MODEL"
+  ],
+  [
+   10,
+   101,
+   0,
+   2,
+   0,
+   "STRING"
+  ],
+  [
+   11,
+   101,
+   1,
+   3,
+   1,
+   "STRING"
+  ]
+ ],
+ "groups": [
+  {
+   "id": 1,
+   "title": "BSAI_功能模块-QwenNodes-BSAI Qwen Prompt Inference-Qwen3.5+3.6 NSFW反推",
+   "bounding": [
+    -813.9449929734724,
+    -1212.7073869482624,
+    3797.1030690601465,
+    1221.2084786067298
+   ],
+   "color": "#88A",
+   "flags": {}
+  },
+  {
+   "id": 2,
+   "title": "分镜脚本备份",
+   "bounding": [
+    1403.7550128222156,
+    -1164.2282925567301,
+    1567.0169399808742,
+    1159.6900123102032
+   ],
+   "color": "#88A",
+   "flags": {}
+  }
+ ],
+ "config": {},
+ "extra": {
+  "ue_links": [],
+  "ds": {
+   "scale": 0.20992832109438017,
+   "offset": [
+    8545.155882525814,
+    5885.73099274826
+   ]
+  },
+  "qgn_navigation_groups": [],
+  "qgn_locked": false
+ },
+ "version": 0.4
+}
